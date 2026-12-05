@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Translation into English – Elon Musk and the Trump campaign (Le Monde, 2024)</title>
+<style>
+  :root {
+    --ink: #1d2733; --muted: #5b6776; --line: #d9dee5; --paper: #fbfaf7;
+    --accent: #1f4e79; --accent-soft: #e8f0f8; --ok: #1e7a46; --ok-soft: #e4f4ea;
+    --ko: #b3261e; --ko-soft: #fbe9e7; --warn: #8a5a00;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  header { background: var(--accent); color: #fff; padding: 2.2rem 1.2rem 1.6rem; }
+  header .wrap { max-width: 860px; margin: 0 auto; }
+  header h1 { margin: 0 0 .4rem; font-size: 1.7rem; line-height: 1.2; font-weight: 600; }
+  header p { margin: 0; opacity: .9; font-size: .98rem; }
+  nav { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .wrap { max-width: 860px; margin: 0 auto; display: flex; gap: .3rem; overflow-x: auto; padding: .5rem 1rem; }
+  nav a { font: 600 .82rem/1 system-ui, sans-serif; color: var(--accent); text-decoration: none;
+    padding: .45rem .7rem; border-radius: 99px; white-space: nowrap; background: var(--accent-soft); }
+  nav a:hover { background: #d5e3f1; }
+  main { max-width: 860px; margin: 0 auto; padding: 1rem 1rem 4rem; }
+  section { margin-top: 2.4rem; scroll-margin-top: 3.5rem; }
+  h2 { font-size: 1.35rem; margin: 0 0 .8rem; color: var(--accent); }
+  .rule { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: .9rem 1.1rem;
+    border-radius: 0 8px 8px 0; margin-bottom: 1.2rem; }
+  .rule p { margin: .35rem 0; }
+  .rule .ds { margin-top: .6rem; padding-top: .6rem; border-top: 1px dashed #b8c8da; }
+  .tag { font: 700 .72rem/1 system-ui, sans-serif; background: var(--accent); color: #fff; padding: .2rem .4rem;
+    border-radius: 4px; vertical-align: 2px; margin-right: .3rem; }
+  table.ref { border-collapse: collapse; width: 100%; margin: .6rem 0 0; font-size: .95rem; background: #fff; }
+  table.ref th, table.ref td { border: 1px solid var(--line); padding: .4rem .6rem; text-align: left; vertical-align: top; }
+  table.ref th { background: #eef2f6; font-family: system-ui, sans-serif; font-size: .85rem; }
+  .ex { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem 1.1rem; margin-bottom: 1.4rem; }
+  .ex h3 { margin: 0 0 .25rem; font-size: 1.05rem; }
+  .ex .consigne { margin: 0 0 .8rem; color: var(--muted); font-style: italic; }
+  ol.items { margin: 0; padding-left: 1.6rem; }
+  ol.items > li { margin: .7rem 0; padding-left: .2rem; }
+  .prompt { display: block; margin-bottom: .3rem; }
+  input[type=text] { width: 100%; font: inherit; font-size: 1rem; padding: .45rem .6rem; border: 1px solid #b9c2cd;
+    border-radius: 6px; background: #fff; color: var(--ink); }
+  input[type=text].gap { width: 9rem; display: inline-block; padding: .2rem .4rem; margin: 0 .2rem; }
+  textarea { width: 100%; font: inherit; font-size: 1rem; padding: .5rem .6rem; border: 1px solid #b9c2cd;
+    border-radius: 6px; min-height: 4.2rem; resize: vertical; }
+  input:focus, textarea:focus, select:focus { outline: 2px solid #8fb3d6; outline-offset: 1px; }
+  .choices { display: inline-flex; gap: .3rem; flex-wrap: wrap; }
+  .choices label { font-family: system-ui, sans-serif; font-size: .9rem; border: 1px solid #b9c2cd; border-radius: 99px;
+    padding: .2rem .7rem; cursor: pointer; background: #fff; user-select: none; }
+  .choices input { position: absolute; opacity: 0; pointer-events: none; }
+  .choices input:checked + span { font-weight: 700; }
+  .choices label:has(input:checked) { background: var(--accent); color: #fff; border-color: var(--accent); }
+  select { font: inherit; font-size: .95rem; padding: .15rem .3rem; border: 1px solid #b9c2cd; border-radius: 6px; background: #fff; margin: 0 .15rem; }
+  li.ok input[type=text], li.ok select { border-color: var(--ok); background: var(--ok-soft); }
+  li.ko input[type=text], li.ko select { border-color: var(--ko); background: var(--ko-soft); }
+  li.ok .choices label:has(input:checked) { background: var(--ok); border-color: var(--ok); }
+  li.ko .choices label:has(input:checked) { background: var(--ko); border-color: var(--ko); }
+  .fb { font-family: system-ui, sans-serif; font-size: .88rem; margin-top: .3rem; }
+  .fb .good { color: var(--ok); font-weight: 600; }
+  .fb .bad { color: var(--ko); font-weight: 600; }
+  .fb .hint { color: var(--warn); display: block; margin-top: .15rem; }
+  .bar { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+  button { font: 600 .9rem/1 system-ui, sans-serif; padding: .6rem 1rem; border-radius: 6px; border: 1px solid var(--accent);
+    background: var(--accent); color: #fff; cursor: pointer; }
+  button.ghost { background: #fff; color: var(--accent); }
+  button:hover { filter: brightness(1.08); }
+  .score { font: 700 .95rem system-ui, sans-serif; margin-left: auto; }
+  .model { display: none; margin-top: .5rem; padding: .6rem .8rem; background: #f4f7fa; border-radius: 6px; font-size: .95rem; }
+  .model.show { display: block; }
+  .model .why { color: var(--muted); font-size: .88rem; font-family: system-ui, sans-serif; }
+  .checklist { list-style: none; padding: 0; margin: .4rem 0 0; }
+  .checklist li { margin: .45rem 0; }
+  .checklist label { display: flex; gap: .55rem; align-items: flex-start; cursor: pointer; }
+  .checklist input { margin-top: .35rem; width: 1rem; height: 1rem; flex: none; }
+  .total { position: sticky; bottom: 0; background: #fff; border-top: 1px solid var(--line); padding: .6rem 1rem;
+    font: 600 .9rem system-ui, sans-serif; text-align: center; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 1rem 2rem; }
+  em.en { font-style: italic; }
+  @media (max-width: 560px) { body { font-size: 16px; } header h1 { font-size: 1.4rem; } input[type=text].gap { width: 7rem; } }
+
+  details.box { background:#fff; border:1px solid var(--line); border-radius:10px; margin:.8rem 0; }
+  details.box summary { cursor:pointer; padding:.7rem 1rem; font-weight:600; color:var(--accent); }
+  details.box .body { padding:0 1rem 1rem; overflow-x:auto; }
+  .back { color:#fff; font:600 .85rem system-ui,sans-serif; display:inline-block; margin-bottom:.6rem; opacity:.9; }
+  .source { background:#fff; border:1px solid var(--line); border-radius:10px; padding:.9rem 1.1rem; }
+  .source p { margin:.5rem 0; } .source .out { color:var(--muted); }
+  td.b { background:#eef3f8; } td.k { background:var(--ko-soft); font-style:italic; }
+  #ex3 textarea { min-height:9rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="back" href="index.html">← All pages</a>
+  <h1>Translation into English – Elon Musk and the Trump campaign (Le Monde, 2024)</h1>
+  <p>The passage to translate is in bold. Read the strategies, do the exercises, and only then open the table of difficulties at the end of the page.</p>
+</div></header>
+<nav><div class="wrap">
+  <a href="#s1">1. Le texte</a><a href="#s2">2. Stratégies</a><a href="#s3">3. Exercises</a><a href="#s4">4. Difficultés</a>
+</div></nav>
+<main>
+<section id="s1">
+  <h2>1. Le texte</h2>
+  <p><em>« Elon Musk, pilier complotiste de la campagne de Donald Trump », sur Franceinfo : un précieux allié en désinformation, Pascal Galinier, Le Monde, November 5, 2024</em></p>
+  <div class="source"><p class="out">Le patron de Tesla, SpaceX et du réseau social X (ex-Twitter) s&#x27;est beaucoup investi dans l&#x27;Etat de Pennsylvanie, l&#x27;un des sept swing states (Etats pivots), qui fut décisif en 2016 pour la victoire du candidat du Parti républicain Donald Trump, qui y avait décroché 45 000 voix de plus que sa rivale Hillary Clinton.</p><p><b>[L&#x27;homme le plus riche des Etats-Unis, sinon du monde, n&#x27;a pas lésiné sur les moyens, devenant un rouage à part entière de la campagne de Donald Trump – qui lui a promis de le nommer à la tête d&#x27;une commission chargée de faire un audit du gouvernement américain, en vue de le « réformer » en profondeur. […]</b><span class="out"></span></p><p><b>Après avoir investi 75 millions de dollars (69 millions d&#x27;euros) dans la campagne du candidat républicain, Elon Musk a promis d&#x27;offrir 1 million de dollars chaque jour à un électeur choisi « au hasard » sur les listes électorales des swing states en échange de la signature d&#x27;une pétition déclarant intouchables le premier et le deuxième amendement de la Constitution américaine – ceux qui garantissent la liberté d&#x27;expression et le port d&#x27;armes –, dont « les médias traditionnels ne veulent pas parler », dit-il.</b><span class="out"></span></p><p><b>Les médias, autre cible de la sphère complotiste… Le réseau X lui offre « une puissance de feu sans pareille ». Elon Musk fait siennes les accusations contre les démocrates d&#x27;acheminer massivement des migrants « illégaux » dans les Etats-clés afin qu&#x27;ils y obtiennent la nationalité américaine et votent pour eux]</b><span class="out"> ; ou celles affirmant que le gouvernement travailliste britannique envisagerait d&#x27;ouvrir des camps de rétention pour se débarrasser des émeutiers d&#x27;extrême droite descendus dans les rues de Southport le 30 juillet après l&#x27;attaque au couteau d&#x27;enfants par un adolescent de 17 ans, né à Cardiff de parents rwandais. […]</span></p><p class="out">Le patron a « lié son destin à celui de Donald Trump », conclut le podcast. Il a offert des habits neufs aux arguments que ne manquera pas de brandir la « trumposphère » au lendemain du 5 novembre, soit pour contester la défaite de son champion, soit pour célébrer sa revanche tant attendue sur « le système » qui l&#x27;avait « spolié » en 2020…</p></div>
+  <p style="color:var(--muted)">Le passage à traduire compte 192 mots.</p>
+</section>
+<section id="s2">
+  <h2>2. Stratégies</h2>
+  <div class="rule"><p><b>Éviter le calque</b></p><ul class="notes"><li><b>Traduire le sens d'une expression figée, pas ses mots</b> : « n'a pas lésiné sur les moyens » → <em>has spared no expense</em>.</li><li><b>Remplacer un nom par un verbe</b> : « la signature d'une pétition » → <em>signing a petition</em> ; « faire un audit » → <em>auditing</em>.</li><li><b>Vérifier la construction des verbes et des adjectifs</b> : <em>tasked with</em> + V-ing, <em>in exchange for</em> + V-ing ; avec un relatif, la préposition va à la fin (<em>which … don't want to talk about</em>).</li><li><b>Se méfier des mots transparents</b> : nationalité → <em>citizenship</em> ; listes électorales → <em>electoral rolls</em> ; médias traditionnels → <em>mainstream media</em> ; complotiste → <em>conspiracy</em>.</li><li><b>Ajouter un verbe aux phrases nominales</b>, si nécessaire : « Les médias, autre cible… » → <em>The media are another target…</em></li><li><b>Respecter les conventions de l'anglais</b> : <em>$75 million</em> (symbole devant, <em>million</em> invariable), majuscules (<em>the First Amendment</em>, <em>the Democrats</em>), guillemets anglais.</li><li><b>Lever les ambiguïtés</b> : « votent pour eux » → <em>vote for the Democrats</em>, si <em>them</em> peut prêter à confusion.</li></ul></div>
+  <div class="rule"><p><b>Contourner un mot qui manque</b></p><ul class="notes"><li><b>Prendre un mot plus général</b> : « rouage » → <em>part</em> ; « acheminer » → <em>bring</em> ; « lésiner » → <em>spend</em>.</li><li><b>Reformuler toute l'expression avec des mots simples et sûrs</b> (voir la colonne « Si tu ne connais pas »).</li><li><b>Changer de construction</b> : un nom devient un verbe, une phrase passive devient active.</li><li><b>Garder le sens, même au prix d'une nuance</b> : une traduction simple coûte peu de points ; un mot inventé ou un blanc en coûte beaucoup.</li><li><b>Ne jamais laisser de blanc, ne jamais inventer un mot</b> (<em>complotist</em>, <em>massively conveying</em>).</li></ul></div>
+</section>
+<section id="s3">
+  <h2>3. Exercises</h2>
+  <div class="ex" id="ex1"></div><div class="ex" id="ex2"></div><div class="ex" id="ex3"></div>
+</section>
+<section id="s4">
+  <h2>4. Les difficultés du passage</h2>
+  <p><em>To open after the exercises.</em></p>
+  <details class="box"><summary>Le tableau des difficultés (traduction naturelle, solution de secours, calque à éviter)</summary><div class="body"><table class="ref"><tr><th>Texte</th><th>Traduction naturelle</th><th>Si tu ne connais pas</th><th>À éviter (calque)</th></tr><tr><td><em>L&#x27;homme le plus riche des États-Unis, sinon du monde</em></td><td>The richest man in the United States, if not the world</td><td class="b">The richest man in America, and maybe in the world</td><td class="k"><em>the most rich</em>, <em>of the United States</em> (après un superlatif : <em>in</em>)</td></tr><tr><td><em>n&#x27;a pas lésiné sur les moyens</em></td><td>has spared no expense ; has pulled out all the stops</td><td class="b">has spent a lot of money</td><td class="k"><em>has not skimped on the means</em></td></tr><tr><td><em>devenant un rouage à part entière de la campagne</em></td><td>becoming a key cog in the campaign ; an integral part of the campaign</td><td class="b">playing a major role in the campaign</td><td class="k"><em>a full wheel</em>, <em>a gear of the campaign</em></td></tr><tr><td><em>qui lui a promis de le nommer à la tête de…</em></td><td>who has promised to put him in charge of… ; to appoint him head of…</td><td class="b">who has promised him an important job: leading…</td><td class="k"><em>to name him at the head of</em></td></tr><tr><td><em>une commission chargée de faire un audit du gouvernement</em></td><td>a commission tasked with auditing the government</td><td class="b">a commission that will examine how the government works</td><td class="k"><em>charged to make an audit of</em></td></tr><tr><td><em>en vue de le « réformer » en profondeur</em></td><td>with a view to “reforming” it from top to bottom ; to overhaul it</td><td class="b">in order to change it completely</td><td class="k"><em>in view to</em></td></tr><tr><td><em>Après avoir investi 75 millions de dollars (69 millions d&#x27;euros)</em></td><td>Having invested $75 million (€69 million) ; After investing…</td><td class="b">After he invested $75 million…</td><td class="k"><em>after having invested 75 millions dollars</em> (<em>million</em> invariable, symbole devant le nombre)</td></tr><tr><td><em>a promis d&#x27;offrir 1 million de dollars chaque jour à un électeur choisi « au hasard »</em></td><td>promised to give $1 million a day to a voter picked “at random”</td><td class="b">promised to give one voter $1 million every day</td><td class="k"><em>to offer… each day to an elector chosen in hazard</em></td></tr><tr><td><em>sur les listes électorales des swing states</em></td><td>from the electoral rolls of the swing states ; from registered voters in…</td><td class="b">among the voters of the swing states</td><td class="k"><em>on the electoral lists</em></td></tr><tr><td><em>en échange de la signature d&#x27;une pétition</em></td><td>in exchange for signing a petition</td><td class="b">if they signed a petition</td><td class="k"><em>in exchange of the signature of</em></td></tr><tr><td><em>déclarant intouchables le premier et le deuxième amendement de la Constitution américaine</em></td><td>declaring the First and Second Amendments to the US Constitution untouchable</td><td class="b">saying that the First and Second Amendments must never be changed</td><td class="k"><em>the first and the second amendment</em> (majuscules ; pluriel)</td></tr><tr><td><em>ceux qui garantissent la liberté d&#x27;expression et le port d&#x27;armes</em></td><td>the amendments that guarantee free speech and the right to bear arms</td><td class="b">which protect freedom of speech and the right to own guns</td><td class="k"><em>the carrying of arms</em></td></tr><tr><td><em>dont « les médias traditionnels ne veulent pas parler », dit-il</em></td><td>which, he says, “the mainstream media don&#x27;t want to talk about”</td><td class="b">which, according to him, the big newspapers and TV channels ignore</td><td class="k"><em>of which the traditional medias don't want to speak, says-he</em></td></tr><tr><td><em>Les médias, autre cible de la sphère complotiste…</em></td><td>The media are another target of conspiracy theorists…</td><td class="b">Conspiracy theorists also attack the media…</td><td class="k"><em>the complotist sphere</em></td></tr><tr><td><em>Le réseau X lui offre « une puissance de feu sans pareille »</em></td><td>X gives him “unrivalled firepower”</td><td class="b">X gives him “a uniquely powerful weapon”</td><td class="k"><em>a power of fire without equal</em></td></tr><tr><td><em>Elon Musk fait siennes les accusations…</em></td><td>Elon Musk has embraced the accusations… ; echoes…</td><td class="b">Elon Musk repeats the accusations…</td><td class="k"><em>makes his the accusations</em></td></tr><tr><td><em>contre les démocrates d&#x27;acheminer massivement des migrants « illégaux » dans les États-clés</em></td><td>that the Democrats are bringing “illegal” migrants into the swing states en masse</td><td class="b">that the Democrats are bringing in large numbers of “illegal” migrants</td><td class="k"><em>against the democrats of conveying massively</em></td></tr><tr><td><em>afin qu&#x27;ils y obtiennent la nationalité américaine et votent pour eux</em></td><td>so that they can obtain US citizenship there and vote for them</td><td class="b">so that they become American citizens and vote for the Democrats</td><td class="k"><em>the American nationality</em> ; <em>them</em> ambigu</td></tr></table></div></details>
+</section>
+</main>
+<div class="total" id="total">Total score: –</div>
+<footer>Your answers are saved in this browser. <button class="ghost" id="resetAll" style="margin-left:.4rem">Clear all</button></footer>
+<script>
+const EX = [{"id": "ex1", "title": "Exercise 1", "type": "choice", "consigne": "Spot the calque: choose the natural translation.", "items": [{"before": "n'a pas lésiné sur les moyens → ", "opts": ["has not skimped on the means", "has spared no expense"], "a": 1, "after": "", "why": "Une expression figée se traduit par son sens."}, {"before": "devenant un rouage à part entière de la campagne → ", "opts": ["becoming a key cog in the campaign", "becoming a full wheel of the campaign"], "a": 0, "after": ""}, {"before": "une commission chargée de faire un audit → ", "opts": ["a commission charged to make an audit", "a commission tasked with auditing"], "a": 1, "after": "", "why": "tasked with + V-ing ; le nom « audit » devient un verbe."}, {"before": "Après avoir investi 75 millions de dollars → ", "opts": ["Having invested $75 million", "After having invested 75 millions dollars"], "a": 0, "after": "", "why": "Symbole devant le nombre, million invariable."}, {"before": "un électeur choisi « au hasard » → ", "opts": ["an elector chosen in hazard", "a voter picked at random"], "a": 1, "after": ""}, {"before": "en échange de la signature d'une pétition → ", "opts": ["in exchange for signing a petition", "in exchange of the signature of a petition"], "a": 0, "after": "", "why": "in exchange for + V-ing."}, {"before": "dont « les médias traditionnels ne veulent pas parler », dit-il → ", "opts": ["of which the traditional medias don't want to speak, says he", "which, he says, the mainstream media don't want to talk about"], "a": 1, "after": "", "why": "La préposition va à la fin ; media est déjà un pluriel."}, {"before": "la sphère complotiste → ", "opts": ["conspiracy theorists", "the complotist sphere"], "a": 0, "after": "", "why": "« Complotist » n'existe pas."}, {"before": "Elon Musk fait siennes les accusations → ", "opts": ["Elon Musk makes his the accusations", "Elon Musk has embraced the accusations"], "a": 1, "after": ""}, {"before": "la nationalité américaine → ", "opts": ["US citizenship", "the American nationality"], "a": 0, "after": "", "why": "Obtenir la nationalité = obtain citizenship."}]}, {"id": "ex2", "title": "Exercise 2", "type": "choice", "consigne": "You don't know the phrase: choose the best way round it.", "items": [{"before": "n'a pas lésiné sur les moyens → ", "opts": ["has spent a lot of money", "has not lésined on the means", "(leave it out)"], "a": 0, "after": "", "why": "Une formule simple coûte peu de points ; un mot inventé ou un blanc en coûte beaucoup."}, {"before": "un rouage à part entière → ", "opts": ["a full rouage", "(leave it out)", "playing a major role in the campaign"], "a": 2, "after": ""}, {"before": "acheminer massivement des migrants → ", "opts": ["bringing in large numbers of migrants", "conveying massively migrants", "(leave it out)"], "a": 0, "after": ""}, {"before": "une puissance de feu sans pareille → ", "opts": ["a power of fire without parallel", "a uniquely powerful weapon", "(leave it out)"], "a": 1, "after": ""}, {"before": "sur les listes électorales des swing states → ", "opts": ["on the electoral lists of the swing states", "among the voters of the swing states", "(leave it out)"], "a": 1, "after": ""}, {"before": "fait siennes les accusations → ", "opts": ["repeats the accusations", "makes his the accusations", "(leave it out)"], "a": 0, "after": ""}]}, {"id": "ex3", "title": "Exercise 3", "type": "translate", "consigne": "Translate the passage, part by part, using the strategies above. Then click “Show a suggested translation” and compare.", "items": [{"q": "L'homme le plus riche des Etats-Unis, sinon du monde, n'a pas lésiné sur les moyens, devenant un rouage à part entière de la campagne de Donald Trump – qui lui a promis de le nommer à la tête d'une commission chargée de faire un audit du gouvernement américain, en vue de le « réformer » en profondeur.", "m": "The richest man in the United States, if not the world, has spared no expense, becoming a key cog in Donald Trump's campaign – Trump has promised to put him in charge of a commission tasked with auditing the US government, with a view to “reforming” it from top to bottom.", "why": "if not the world ; has spared no expense ; tasked with + V-ing ; with a view to + V-ing."}, {"q": "Après avoir investi 75 millions de dollars (69 millions d'euros) dans la campagne du candidat républicain, Elon Musk a promis d'offrir 1 million de dollars chaque jour à un électeur choisi « au hasard » sur les listes électorales des swing states en échange de la signature d'une pétition déclarant intouchables le premier et le deuxième amendement de la Constitution américaine – ceux qui garantissent la liberté d'expression et le port d'armes –, dont « les médias traditionnels ne veulent pas parler », dit-il.", "m": "Having invested $75 million (€69 million) in the Republican candidate's campaign, Elon Musk promised to give $1 million every day to a voter picked “at random” from the electoral rolls of the swing states, in exchange for signing a petition declaring the First and Second Amendments to the US Constitution untouchable – the amendments that guarantee free speech and the right to bear arms, which “the mainstream media don't want to talk about”, he says.", "why": "$75 million ; at random ; in exchange for signing ; the First and Second Amendments ; free speech, the right to bear arms ; préposition rejetée à la fin."}, {"q": "Les médias, autre cible de la sphère complotiste… Le réseau X lui offre « une puissance de feu sans pareille ». Elon Musk fait siennes les accusations contre les démocrates d'acheminer massivement des migrants « illégaux » dans les Etats-clés afin qu'ils y obtiennent la nationalité américaine et votent pour eux.", "m": "The media are another target of the conspiracy sphere… X gives him “unrivalled firepower”. Elon Musk has embraced accusations that the Democrats are bringing “illegal” migrants into the swing states en masse so that they can obtain American citizenship there and vote for them.", "why": "un verbe dans la phrase nominale ; conspiracy ; has embraced ; accusations that… ; citizenship."}]}];
+/* ---------- Outils ---------- */
+const store = {
+  get(k) { try { return JSON.parse(localStorage.getItem('musk-' + k)); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem('musk-' + k, JSON.stringify(v)); } catch (e) {} },
+  clear() { try { Object.keys(localStorage).filter(k => k.startsWith('musk-')).forEach(k => localStorage.removeItem(k)); } catch (e) {} },
+};
+function norm(s) {
+  return (s || '').toLowerCase()
+    .replace(/[‘’ʼ`´]/g, "'").replace(/[“”]/g, '"')
+    .replace(/\bcan't\b/g, 'cannot').replace(/\bcan not\b/g, 'cannot')
+    .replace(/\bdon't\b/g, 'do not').replace(/\bdoesn't\b/g, 'does not').replace(/\bdidn't\b/g, 'did not')
+    .replace(/\bisn't\b/g, 'is not').replace(/\baren't\b/g, 'are not').replace(/\bwon't\b/g, 'will not')
+    .replace(/\bit's\b/g, 'it is').replace(/\bshouldn't\b/g, 'should not').replace(/\bcouldn't\b/g, 'could not')
+    .replace(/[.,;:!?"()]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const scores = {};
+
+/* ---------- Rendu ---------- */
+function render(ex) {
+  const box = document.getElementById(ex.id);
+  const saved = store.get(ex.id) || {};
+  let h = `<h3>${ex.title}</h3><p class="consigne">${ex.consigne}</p><ol class="items">`;
+  ex.items.forEach((it, i) => {
+    const v = saved[i];
+    if (ex.type === 'rewrite') {
+      const val = v != null ? v : (ex.prefill ? it.start : '');
+      h += `<li data-i="${i}"><span class="prompt">${esc(it.q)}</span>
+        <input type="text" autocomplete="off" spellcheck="false" value="${esc(val)}"><div class="fb"></div></li>`;
+    } else if (ex.type === 'choice') {
+      h += `<li data-i="${i}">${esc(it.before)}<span class="choices">` +
+        it.opts.map((o, j) => `<label><input type="radio" name="${ex.id}-${i}" value="${j}" ${v == j ? 'checked' : ''}><span>${esc(o)}</span></label>`).join('') +
+        `</span>${esc(it.after)}<div class="fb"></div></li>`;
+    } else if (ex.type === 'gap') {
+      h += `<li data-i="${i}">${esc(it.before)} ${it.hint ? `<em>${esc(it.hint)}</em>` : ''}
+        <input type="text" class="gap" ${ex.wide ? 'style="width:12rem"' : ''} autocomplete="off" spellcheck="false" value="${esc(v || '')}"> ${esc(it.after)}<div class="fb"></div></li>`;
+    } else if (ex.type === 'article') {
+      let s = '';
+      it.parts.forEach((p, k) => {
+        s += esc(p);
+        if (k < it.parts.length - 1) {
+          const cur = v ? v[k] : '';
+          const cap = k === 0 && p === '';
+          s += `<select data-k="${k}"><option value="">…</option><option value="Ø" ${cur === 'Ø' ? 'selected' : ''}>Ø</option><option value="the" ${cur === 'the' ? 'selected' : ''}>${cap ? 'The' : 'the'}</option></select>`;
+        }
+      });
+      h += `<li data-i="${i}">${s}<div class="fb"></div></li>`;
+    } else if (ex.type === 'translate') {
+      h += `<li data-i="${i}"><span class="prompt">${esc(it.q)}</span>
+        <textarea spellcheck="false">${esc(v || '')}</textarea>
+        <div class="model"><div>${it.m}</div><div class="why">Points to check: ${it.why}</div></div></li>`;
+    }
+  });
+  h += '</ol><div class="bar">';
+  if (ex.type === 'translate') {
+    h += `<button data-act="show">Show a suggested translation</button><button class="ghost" data-act="reset">Clear</button>`;
+  } else {
+    h += `<button data-act="check">Check</button><button class="ghost" data-act="solution">Show answers</button><button class="ghost" data-act="reset">Clear</button><span class="score"></span>`;
+  }
+  h += '</div>';
+  box.innerHTML = h;
+
+  box.addEventListener('input', () => save(ex));
+  box.addEventListener('change', () => save(ex));
+  box.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); check(ex); } });
+  box.querySelector('.bar').addEventListener('click', e => {
+    const act = e.target.dataset.act; if (!act) return;
+    if (act === 'check') check(ex);
+    if (act === 'solution') check(ex, true);
+    if (act === 'show') box.querySelectorAll('.model').forEach(m => m.classList.toggle('show'));
+    if (act === 'reset') { store.set(ex.id, {}); delete scores[ex.id]; render(ex); updateTotal(); }
+  });
+}
+
+function read(ex, li) {
+  if (ex.type === 'rewrite' || ex.type === 'gap') return li.querySelector('input').value;
+  if (ex.type === 'translate') return li.querySelector('textarea').value;
+  if (ex.type === 'choice') { const r = li.querySelector('input:checked'); return r ? +r.value : null; }
+  if (ex.type === 'article') return [...li.querySelectorAll('select')].map(s => s.value);
+}
+function save(ex) {
+  const box = document.getElementById(ex.id), data = {};
+  box.querySelectorAll('li[data-i]').forEach(li => data[li.dataset.i] = read(ex, li));
+  store.set(ex.id, data);
+}
+
+function check(ex, reveal = false) {
+  const box = document.getElementById(ex.id);
+  let ok = 0;
+  box.querySelectorAll('li[data-i]').forEach(li => {
+    const it = ex.items[li.dataset.i], v = read(ex, li), fb = li.querySelector('.fb');
+    let good = false, expected = '', hint = '';
+    if (ex.type === 'rewrite') {
+      good = it.a.some(a => norm(a) === norm(v));
+      expected = it.a[0];
+      if (ex.noQuestionMark && /\?\s*$/.test(v)) { good = false; hint = 'Pas de point d’interrogation : ce n’est pas une question.'; }
+      if (ex.needQuestionMark && good && !/\?\s*$/.test(v)) hint = 'N’oublie pas le point d’interrogation.';
+    } else if (ex.type === 'gap') {
+      good = it.a.some(a => norm(a) === norm(v)); expected = it.a.join(' / ');
+    } else if (ex.type === 'choice') {
+      good = v === it.a; expected = it.opts[it.a];
+    } else if (ex.type === 'article') {
+      good = it.a.every((a, k) => v[k] === a); expected = it.a.join(' … ');
+    }
+    if (good) ok++;
+    li.classList.toggle('ok', good); li.classList.toggle('ko', !good);
+    const empty = v == null || (typeof v === 'string' && !v.trim()) || (Array.isArray(v) && v.some(x => !x));
+    if (good) fb.innerHTML = `<span class="good">✓ Correct</span>` + (it.why ? ` – ${it.why}` : '') + (hint ? `<span class="hint">${hint}</span>` : '');
+    else if (reveal || !empty) fb.innerHTML = `<span class="bad">✗</span> ${reveal || !empty ? 'Expected answer: <b>' + esc(expected) + '</b>' : ''}` + (it.why ? ` – ${it.why}` : '') + (hint ? `<span class="hint">${hint}</span>` : '');
+    else fb.innerHTML = `<span class="bad">Not answered</span>`;
+  });
+  scores[ex.id] = [ok, ex.items.length];
+  box.querySelector('.score').textContent = `${ok} / ${ex.items.length}`;
+  updateTotal();
+}
+function updateTotal() {
+  const v = Object.values(scores);
+  if (!v.length) { document.getElementById('total').textContent = 'Total score: –'; return; }
+  const ok = v.reduce((a, b) => a + b[0], 0), n = v.reduce((a, b) => a + b[1], 0);
+  document.getElementById('total').textContent = `Total score (checked exercises): ${ok} / ${n}`;
+}
+
+/* Listes de méthode */
+document.querySelectorAll('.checklist').forEach(ul => {
+  const k = ul.dataset.key, saved = store.get(k) || [];
+  const boxes = ul.querySelectorAll('input');
+  boxes.forEach((b, i) => { b.checked = !!saved[i]; b.addEventListener('change', () => store.set(k, [...boxes].map(x => x.checked))); });
+});
+
+EX.forEach(render);
+document.getElementById('resetAll').addEventListener('click', () => {
+  if (!confirmReset()) return;
+  store.clear(); for (const k in scores) delete scores[k];
+  EX.forEach(render); document.querySelectorAll('.checklist input').forEach(b => b.checked = false); updateTotal();
+});
+function confirmReset() {
+  const b = document.getElementById('resetAll');
+  if (b.dataset.armed) { delete b.dataset.armed; b.textContent = 'Clear all'; return true; }
+  b.dataset.armed = '1'; b.textContent = 'Click again to confirm';
+  setTimeout(() => { delete b.dataset.armed; b.textContent = 'Clear all'; }, 3000);
+  return false;
+}
+</script>
+</body>
+</html>
