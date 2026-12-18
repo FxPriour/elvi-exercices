@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Translation into English – Les Thibault (mock exam #2)</title>
+<style>
+  :root {
+    --ink: #1d2733; --muted: #5b6776; --line: #d9dee5; --paper: #fbfaf7;
+    --accent: #1f4e79; --accent-soft: #e8f0f8; --ok: #1e7a46; --ok-soft: #e4f4ea;
+    --ko: #b3261e; --ko-soft: #fbe9e7; --warn: #8a5a00;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  header { background: var(--accent); color: #fff; padding: 2.2rem 1.2rem 1.6rem; }
+  header .wrap { max-width: 860px; margin: 0 auto; }
+  header h1 { margin: 0 0 .4rem; font-size: 1.7rem; line-height: 1.2; font-weight: 600; }
+  header p { margin: 0; opacity: .9; font-size: .98rem; }
+  nav { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .wrap { max-width: 860px; margin: 0 auto; display: flex; gap: .3rem; overflow-x: auto; padding: .5rem 1rem; }
+  nav a { font: 600 .82rem/1 system-ui, sans-serif; color: var(--accent); text-decoration: none;
+    padding: .45rem .7rem; border-radius: 99px; white-space: nowrap; background: var(--accent-soft); }
+  nav a:hover { background: #d5e3f1; }
+  main { max-width: 860px; margin: 0 auto; padding: 1rem 1rem 4rem; }
+  section { margin-top: 2.4rem; scroll-margin-top: 3.5rem; }
+  h2 { font-size: 1.35rem; margin: 0 0 .8rem; color: var(--accent); }
+  .rule { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: .9rem 1.1rem;
+    border-radius: 0 8px 8px 0; margin-bottom: 1.2rem; }
+  .rule p { margin: .35rem 0; }
+  .rule .ds { margin-top: .6rem; padding-top: .6rem; border-top: 1px dashed #b8c8da; }
+  .tag { font: 700 .72rem/1 system-ui, sans-serif; background: var(--accent); color: #fff; padding: .2rem .4rem;
+    border-radius: 4px; vertical-align: 2px; margin-right: .3rem; }
+  table.ref { border-collapse: collapse; width: 100%; margin: .6rem 0 0; font-size: .95rem; background: #fff; }
+  table.ref th, table.ref td { border: 1px solid var(--line); padding: .4rem .6rem; text-align: left; vertical-align: top; }
+  table.ref th { background: #eef2f6; font-family: system-ui, sans-serif; font-size: .85rem; }
+  .ex { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem 1.1rem; margin-bottom: 1.4rem; }
+  .ex h3 { margin: 0 0 .25rem; font-size: 1.05rem; }
+  .ex .consigne { margin: 0 0 .8rem; color: var(--muted); font-style: italic; }
+  ol.items { margin: 0; padding-left: 1.6rem; }
+  ol.items > li { margin: .7rem 0; padding-left: .2rem; }
+  .prompt { display: block; margin-bottom: .3rem; }
+  input[type=text] { width: 100%; font: inherit; font-size: 1rem; padding: .45rem .6rem; border: 1px solid #b9c2cd;
+    border-radius: 6px; background: #fff; color: var(--ink); }
+  input[type=text].gap { width: 9rem; display: inline-block; padding: .2rem .4rem; margin: 0 .2rem; }
+  textarea { width: 100%; font: inherit; font-size: 1rem; padding: .5rem .6rem; border: 1px solid #b9c2cd;
+    border-radius: 6px; min-height: 4.2rem; resize: vertical; }
+  input:focus, textarea:focus, select:focus { outline: 2px solid #8fb3d6; outline-offset: 1px; }
+  .choices { display: inline-flex; gap: .3rem; flex-wrap: wrap; }
+  .choices label { font-family: system-ui, sans-serif; font-size: .9rem; border: 1px solid #b9c2cd; border-radius: 99px;
+    padding: .2rem .7rem; cursor: pointer; background: #fff; user-select: none; }
+  .choices input { position: absolute; opacity: 0; pointer-events: none; }
+  .choices input:checked + span { font-weight: 700; }
+  .choices label:has(input:checked) { background: var(--accent); color: #fff; border-color: var(--accent); }
+  select { font: inherit; font-size: .95rem; padding: .15rem .3rem; border: 1px solid #b9c2cd; border-radius: 6px; background: #fff; margin: 0 .15rem; }
+  li.ok input[type=text], li.ok select { border-color: var(--ok); background: var(--ok-soft); }
+  li.ko input[type=text], li.ko select { border-color: var(--ko); background: var(--ko-soft); }
+  li.ok .choices label:has(input:checked) { background: var(--ok); border-color: var(--ok); }
+  li.ko .choices label:has(input:checked) { background: var(--ko); border-color: var(--ko); }
+  .fb { font-family: system-ui, sans-serif; font-size: .88rem; margin-top: .3rem; }
+  .fb .good { color: var(--ok); font-weight: 600; }
+  .fb .bad { color: var(--ko); font-weight: 600; }
+  .fb .hint { color: var(--warn); display: block; margin-top: .15rem; }
+  .bar { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+  button { font: 600 .9rem/1 system-ui, sans-serif; padding: .6rem 1rem; border-radius: 6px; border: 1px solid var(--accent);
+    background: var(--accent); color: #fff; cursor: pointer; }
+  button.ghost { background: #fff; color: var(--accent); }
+  button:hover { filter: brightness(1.08); }
+  .score { font: 700 .95rem system-ui, sans-serif; margin-left: auto; }
+  .model { display: none; margin-top: .5rem; padding: .6rem .8rem; background: #f4f7fa; border-radius: 6px; font-size: .95rem; }
+  .model.show { display: block; }
+  .model .why { color: var(--muted); font-size: .88rem; font-family: system-ui, sans-serif; }
+  .checklist { list-style: none; padding: 0; margin: .4rem 0 0; }
+  .checklist li { margin: .45rem 0; }
+  .checklist label { display: flex; gap: .55rem; align-items: flex-start; cursor: pointer; }
+  .checklist input { margin-top: .35rem; width: 1rem; height: 1rem; flex: none; }
+  .total { position: sticky; bottom: 0; background: #fff; border-top: 1px solid var(--line); padding: .6rem 1rem;
+    font: 600 .9rem system-ui, sans-serif; text-align: center; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 1rem 2rem; }
+  em.en { font-style: italic; }
+  @media (max-width: 560px) { body { font-size: 16px; } header h1 { font-size: 1.4rem; } input[type=text].gap { width: 7rem; } }
+
+  details.box { background:#fff; border:1px solid var(--line); border-radius:10px; margin:.8rem 0; }
+  details.box summary { cursor:pointer; padding:.7rem 1rem; font-weight:600; color:var(--accent); }
+  details.box .body { padding:0 1rem 1rem; overflow-x:auto; }
+  .back { color:#fff; font:600 .85rem system-ui,sans-serif; display:inline-block; margin-bottom:.6rem; opacity:.9; }
+  .source { background:#fff; border:1px solid var(--line); border-radius:10px; padding:.9rem 1.1rem; }
+  .source p { margin:.5rem 0; } .source .out { color:var(--muted); }
+  td.b { background:#eef3f8; } td.k { background:var(--ko-soft); font-style:italic; }
+  #ex7 textarea { min-height:14rem; }
+  .note { color:var(--muted); font-size:.92rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="back" href="index.html">← All pages</a>
+  <h1>Translation into English – <em>Les Thibault</em> (mock exam #2)</h1>
+  <p>Your draft of the thème: what cost you points, how to translate the French imperfect, and seven exercises. Keep your exam paper next to you.</p>
+</div></header>
+<nav><div class="wrap">
+  <a href="#s1">1. Bilan</a><a href="#s2">2. L'imparfait et would</a><a href="#s3">3. Possessifs</a><a href="#s4">4. Pas de blanc</a><a href="#s4b">5. Adjectifs</a><a href="#s5">6. Exercises</a><a href="#s6">7. Corrigés et Gilbert</a>
+</div></nav>
+<main>
+<section id="s1">
+  <h2>1. Bilan de ton brouillon</h2>
+  <p>Ce qui coûte le plus de points, ce n'est pas la grammaire : ce sont <b>les blancs</b> et <b>les contresens</b>. Viennent ensuite un emploi systématique de <em>would</em>, les possessifs (<em>his</em> pour une femme) et les mots français ou faux amis.</p>
+  <table class="ref"><tr><th>Problème</th><th>Exemples dans ton brouillon</th></tr>
+  <tr><td>Blancs (omissions)</td><td>poussière, tiroir, gant, « se fixe au loin », « recomposer », « dont le chapeau », « mouchoir » : une dizaine de trous</td></tr>
+  <tr><td><em>would</em> = imparfait</td><td><em>An office would be…, would cover, would stray, as she would pass, would slip askew</em></td></tr>
+  <tr><td>Possessifs</td><td><em>his hand, his attention, his husband, his imagination</em> (il s'agit d'une femme)</td></tr>
+  <tr><td>Mots français, faux amis</td><td><em>office, coin, en masse, plateform, seconde, Un, summary evening, chair, ombrella, tittycoat</em></td></tr>
+  <tr><td>Contresens</td><td><em>was not mistrust, had believed that see, she loses his attention, fidged</em></td></tr>
+  <tr><td>Fautes de base</td><td><em>a women, a young women, a ombrella, an coin, reconized, come back, one hundred times</em></td></tr></table>
+  <p><b>Ce qui est réussi :</b> le plus-que-parfait du retour en arrière (<em>she had stood up, she had recognized</em>), <em>the person who used to live here</em>, l'emploi des notes du sujet. Ta correction en haut de page (<em>There was a desk in the middle of the bedroom</em>) est juste : quand tu te relis, tu te corriges. Garde 15 minutes pour la relecture.</p>
+</section>
+<section id="s2">
+  <h2>2. Traduire l'imparfait : quand employer <em>would</em> ?</h2>
+  <div class="rule"><p><b>Point de départ.</b> En anglais, <em>would</em> exprime d'abord le conditionnel (<em>it would be</em> = ce serait) ou le futur dans le passé (<em>he said he would come</em>). <em>An office would be in the bedroom's centre</em> se lit donc « Un bureau serait au centre de la chambre » : une hypothèse, pas une description.</p>
+  <p><b>L'imparfait n'a pas d'équivalent unique.</b> Il faut d'abord se demander quelle est sa valeur dans la phrase.</p></div>
+  <table class="ref"><tr><th>Valeur de l'imparfait</th><th>Traduction</th><th>Exemple</th></tr>
+  <tr><td>Description, décor, état</td><td>Prétérit simple</td><td>Un bureau <b>occupait</b> le centre de la chambre.<br>→ A desk <b>stood</b> in the middle of the room.</td></tr>
+  <tr><td>Action en cours (arrière-plan d'un autre événement)</td><td><em>was/were</em> + V-ing</td><td>Comme elle <b>passait</b> en tramway…<br>→ As she <b>was riding</b> past in a tram…</td></tr>
+  <tr><td>Habitude, répétition (verbe d'action)</td><td>Prétérit simple, <em>used to</em> ou <em>would</em></td><td>Enfant, je <b>jouais</b> au tennis le mercredi.<br>→ As a child, I <b>played / used to play / would play</b> tennis on Wednesdays.</td></tr>
+  <tr><td>Habitude, état durable (<em>être, avoir, habiter, savoir, aimer</em>…)</td><td>Prétérit simple ou <em>used to</em>, <b>jamais</b> <em>would</em></td><td>Nous <b>habitions</b> à Lyon.<br>→ We <b>lived / used to live</b> in Lyon. (✗ <em>would live</em>)</td></tr>
+  <tr><td>Hypothèse après <em>si</em></td><td>Prétérit (et <em>would</em> dans la principale)</td><td>S'il <b>pleuvait</b>, je resterais.<br>→ If it <b>rained</b>, I would stay.</td></tr>
+  <tr><td>Discours indirect, concordance</td><td>Prétérit (simple ou en -ing)</td><td>Elle savait qu'il <b>mentait</b>.<br>→ She knew he <b>was lying</b>.</td></tr></table>
+  <div class="rule" style="margin-top:1.2rem"><p><b>Le test pour <em>would</em></b> – il faut trois « oui » :</p>
+  <ol><li>Est-ce une <b>habitude</b> ? (on peut ajouter « d'habitude », « chaque fois », « tous les soirs » sans changer le sens)</li>
+  <li>Est-ce un <b>verbe d'action</b> ? (<em>go, read, drive, call</em>… mais pas <em>be, have, live, know, like</em>)</li>
+  <li>Le <b>cadre passé</b> est-il déjà posé ? (<em>When I was a child…, Every summer…, In those days…</em>)</li></ol>
+  <p>Exemple type : <em>When I was a child, my dad would drive me to school every day.</em> Trois « oui ».</p>
+  <p class="ds"><b>Dans le texte de Martin du Gard, il n'y a aucune habitude</b> : tous les imparfaits sont des descriptions (<em>occupait, couvrait, traînait, habitait</em>) ou des actions en cours (<em>passait, pleurait, chavirait, tirait</em>). Donc zéro <em>would</em>.</p>
+  <p><b>Bonus : le présent de narration.</b> Au milieu du récit, l'auteur passe au présent (<em>l'assaille, échappe, se fixe</em>). En anglais, c'est possible pour l'effet, mais le prétérit est plus sûr : <em>A memory came over her…</em></p></div>
+</section>
+<section id="s3">
+  <h2>3. Les possessifs : <em>his</em>, <em>her</em>, <em>its</em>, <em>their</em></h2>
+  <div class="rule"><p>En français, le possessif s'accorde avec <b>la chose possédée</b> : <em>sa</em> main (main est féminin). En anglais, il s'accorde avec <b>le possesseur</b> : la main d'une femme, c'est <em>her hand</em> ; celle d'un homme, <em>his hand</em>.</p>
+  <p><b>Réflexe en relecture :</b> à chaque <em>his</em> ou <em>her</em>, demande-toi « à qui ? ».</p></div>
+  <table class="ref"><tr><th>Possesseur</th><th>Possessif</th></tr>
+  <tr><td>un homme (<em>Jérôme</em>)</td><td><em>his</em> : his hat, his wife</td></tr>
+  <tr><td>une femme (<em>elle</em>, Anna)</td><td><em>her</em> : her hand, her husband, her attention</td></tr>
+  <tr><td>une chose, un animal (en général)</td><td><em>its</em> : the desk and its drawer</td></tr>
+  <tr><td>plusieurs personnes ; <em>everyone, someone</em></td><td><em>their</em> : the students and their papers</td></tr></table>
+</section>
+<section id="s4">
+  <h2>4. Ne jamais laisser de blanc</h2>
+  <div class="rule"><p>Un blanc est compté comme une omission, l'une des fautes les plus lourdes. Une traduction approximative mais juste sur le sens coûte beaucoup moins. Stratégies de secours :</p>
+  <ul><li><b>Le mot plus général</b> : <em>gant de filoselle</em> → <em>a glove</em> ; <em>jupon</em> → <em>her skirt</em>.</li>
+  <li><b>La paraphrase</b> : <em>se fixe au loin</em> → <em>she stares into the distance</em>.</li>
+  <li><b>Le verbe simple</b> : <em>recomposer</em> → <em>imagine again</em> ; <em>tirer de</em> → <em>take out of</em>.</li>
+  <li><b>Les notes du sujet</b> : elles sont là pour être utilisées (<em>en tapon</em> : chiffonné → <em>crumpled</em>).</li></ul>
+  <p><b>Méthode :</b> au brouillon, laisse un blanc si tu bloques, mais reviens-y avant de recopier. Sur la copie finale, aucun trou.</p></div>
+</section>
+<section id="s4b">
+  <h2>5. L'ordre des adjectifs</h2>
+  <div class="rule"><p>En français, la plupart des adjectifs suivent le nom (<em>un gant noir</em>). En anglais, ils viennent <b>tous avant le nom</b>, dans un ordre assez fixe. Plus l'adjectif est objectif et permanent, plus il est proche du nom.</p></div>
+  <table class="ref"><tr><th>Opinion</th><th>Taille</th><th>Âge</th><th>Forme</th><th>Couleur</th><th>Origine</th><th>Matière</th><th>Fonction + nom</th></tr>
+  <tr><td>shabby, cruel</td><td>large, small</td><td>old, young</td><td>round</td><td>black, white</td><td>French</td><td>silk, wooden</td><td>writing desk</td></tr></table>
+  <ul>
+  <li><b>Dans le texte :</b> <em>a shabby black silk glove</em> (opinion, couleur, matière) ; <em>a large white handkerchief</em> (taille, couleur).</li>
+  <li><b>L'ordre s'inverse souvent par rapport au français :</b> <em>un gros mouchoir blanc</em> → <em>a large white handkerchief</em> ; <em>une vieille table ronde en bois</em> → <em>an old round wooden table</em>.</li>
+  <li><b>La matière</b> est souvent un nom employé comme adjectif (<em>a silk glove, a metal box</em>) ou un adjectif en <em>-en</em> (<em>wooden, woollen</em>).</li>
+  <li><b>Pas de virgule</b> entre des adjectifs de catégories différentes ; virgule seulement entre deux adjectifs de même catégorie (<em>a cold, dark night</em>).</li>
+  <li><b>Pas plus de trois adjectifs</b> en pratique : au-delà, on passe par un complément (<em>a glove made of black silk</em>).</li></ul>
+</section>
+<section id="s5">
+  <h2>6. Exercises</h2>
+  <div class="ex" id="ex1"></div><div class="ex" id="ex2"></div><div class="ex" id="ex3"></div><div class="ex" id="ex4"></div><div class="ex" id="ex5"></div><div class="ex" id="ex6"></div>
+  <div class="ex" id="ex8"></div>
+  <div class="ex" id="ex7"></div>
+  <div class="ex"><h3>Checklist for your reread</h3><ul class="checklist" data-key="check7">
+  <li><label><input type="checkbox"><span>No blanks.</span></label></li>
+  <li><label><input type="checkbox"><span>No <em>would</em> unless the three tests say yes.</span></label></li>
+  <li><label><input type="checkbox"><span>Every <em>his/her</em> checked: whose is it?</span></label></li>
+  <li><label><input type="checkbox"><span>No French words left (<em>coin, seconde, plateform</em>…).</span></label></li>
+  <li><label><input type="checkbox"><span><em>woman</em> (one) / <em>women</em> (several).</span></label></li>
+  <li><label><input type="checkbox"><span>Adjectives in the right order, all before the noun.</span></label></li></ul></div>
+</section>
+<section id="s6">
+  <h2>7. Mots, contresens et traduction publiée</h2>
+  <p><em>To open after the exercises.</em></p>
+  <details class="box"><summary>Mots français et faux amis</summary><div class="body"><table class="ref"><tr><th>Français</th><th>Ton brouillon</th><th>Bonne traduction</th></tr>
+  <tr><td>un bureau (meuble)</td><td class="k">office</td><td><em>a desk</em> (<em>an office</em> = un bureau, la pièce)</td></tr>
+  <tr><td>dans un angle</td><td class="k">in an coin</td><td><em>in a corner</em> (<em>a coin</em> = une pièce de monnaie)</td></tr>
+  <tr><td>un amas de lettres</td><td class="k">letters en masse</td><td><em>a pile / heap of letters</em></td></tr>
+  <tr><td>un éventail</td><td class="k">a ombrella</td><td><em>a fan</em> (<em>an umbrella</em> = un parapluie)</td></tr>
+  <tr><td>les quais</td><td class="k">the plateform</td><td><em>the embankment / the quays</em> (ici, les quais du fleuve)</td></tr>
+  <tr><td>un banc</td><td class="k">a chair</td><td><em>a bench</em></td></tr>
+  <tr><td>un soir d'été</td><td class="k">a summary evening</td><td><em>one summer evening</em> (<em>summary</em> = résumé)</td></tr>
+  <tr><td>une seconde</td><td class="k">seconde</td><td><em>a second</em></td></tr>
+  <tr><td>son jupon</td><td class="k">her tittycoat</td><td><em>her petticoat</em> (orthographe à vérifier !)</td></tr>
+  <tr><td>cent fois</td><td class="k">one hundred times</td><td><em>a hundred times</em></td></tr></table></div></details>
+  <details class="box"><summary>Contresens : comprendre avant de traduire</summary><div class="body"><table class="ref"><tr><th>Français</th><th>Ton brouillon</th><th>Sens et traduction</th></tr>
+  <tr><td>Celui qui habitait là n'était guère méfiant.</td><td class="k">was not mistrust</td><td>« guère » = pas beaucoup ; <em>méfiant</em> est un adjectif → <em>was hardly the suspicious type</em></td></tr>
+  <tr><td>Sa main s'est brusquement raidie</td><td class="k">fidged / figed</td><td><em>se raidir</em> = devenir raide → <em>her hand suddenly stiffened</em></td></tr>
+  <tr><td>son attention lui échappe</td><td class="k">she loses his attention</td><td>sujet = son attention → <em>her attention wanders / drifts</em></td></tr>
+  <tr><td>elle avait cru voir</td><td class="k">had believed that see</td><td>avoir l'impression de voir → <em>she thought she saw</em></td></tr>
+  <tr><td>penché vers une jeune femme</td><td class="k">(omis)</td><td><em>leaning towards / bending over a young woman</em></td></tr>
+  <tr><td>s'était plu à recomposer</td><td class="k">had liked to</td><td><em>se plaire à</em> = prendre plaisir à → <em>had delighted in piecing together</em></td></tr></table></div></details>
+  <details class="box"><summary>Ce que fait un traducteur publié : Stuart Gilbert (1939)</summary><div class="body">
+  <p class="note">Roger Martin du Gard, <em>The Thibaults</em>, translated by Stuart Gilbert (New York, The Viking Press, 1939). The full side-by-side comparison is in your Word worksheet; here are the key choices.</p>
+  <table class="ref"><tr><th>Texte</th><th>Gilbert</th><th>Ce qu'on en retient</th></tr>
+  <tr><td>Un bureau occupait…, une fine poussière couvrait…</td><td><em>The desk occupied… a layer of fine dust covered…</em></td><td>Aucun <em>would</em> : prétérit simple pour la description.</td></tr>
+  <tr><td>n'était guère méfiant</td><td><em>was certainly of a trusting nature</em></td><td>Dire le contraire du contraire : la négation devient une affirmation (modulation).</td></tr>
+  <tr><td>Elle tira le tiroir du bureau : un amas de lettres…</td><td><em>She pulled out a drawer in the desk and saw a number of letters…</em></td><td>Une phrase nominale reçoit un verbe (<em>saw</em>).</td></tr>
+  <tr><td>en tapon, un humble gant de filoselle noire</td><td><em>screwed up in a ball, a shabby black silk glove</em></td><td>Le mot juste (<em>shabby</em>), le mot plus général (<em>silk</em>), l'ordre des adjectifs.</td></tr>
+  <tr><td>Sa main s'est brusquement raidie</td><td><em>Her fingers tightened</em></td><td>Un choix plus libre, mais le sens est rendu.</td></tr>
+  <tr><td>Un souvenir l'assaille…</td><td><em>A memory floated up into her mind…</em></td><td>Présent de narration rendu au prétérit.</td></tr>
+  <tr><td>Il y a deux ans, comme elle passait…</td><td><em>two years before, as she had been going in a tram…</em></td><td>Plus-que-parfait pour le retour en arrière ; <em>before</em>, pas <em>ago</em>.</td></tr>
+  <tr><td>sur les quais</td><td><em>along the banks of the Seine</em></td><td>Expliciter pour le lecteur étranger.</td></tr>
+  <tr><td>une jeune femme qui pleurait sur un banc !</td><td><em>a girl who was sitting on one of the benches by the riverside. The girl was crying.</em></td><td>Couper une phrase trop longue.</td></tr>
+  <tr><td>sa cruelle imagination… s'était plu à</td><td><em>her fancy had cruelly enlarged on… taking a sad pleasure in</em></td><td>Changer de nature grammaticale : adjectif → adverbe.</td></tr>
+  <tr><td>la douleur vulgaire de la femme, dont le chapeau chavirait</td><td><em>the young woman shamelessly parading her grief, with her hat clumsily askew</em></td><td>Nom → verbe ; <em>dont</em> → <em>with</em>.</td></tr>
+  <tr><td>tirait hâtivement de son jupon un gros mouchoir blanc</td><td><em>hastily extracting from her skirt a large, coarse handkerchief</em></td><td>Le mot plus général (<em>skirt</em>) ; virgule entre deux adjectifs de même catégorie… mais <em>blanc</em> a disparu.</td></tr>
+  <tr><td>Celui qui habitait là</td><td><em>The man who used the room</em></td><td>Gilbert connaît le roman ; sans ce contexte, <em>whoever</em> est plus prudent.</td></tr></table>
+  <p><b>Attention :</b> Gilbert réécrit librement plusieurs passages (<em>daydream, half-forgotten scene, made her stiffen</em>) et laisse tomber des mots (<em>blanc</em>). Un traducteur publié peut se le permettre ; en concours, le correcteur vérifie que chaque élément du texte est rendu. Reste plus près du texte.</p></div></details>
+</section>
+</main>
+<div class="total" id="total">Total score: –</div>
+<footer>Your answers are saved in this browser. <button class="ghost" id="resetAll" style="margin-left:.4rem">Clear all</button></footer>
+<script>
+const EX = [{"id": "ex1", "title": "Exercise 1 – Translate the imperfect", "type": "choice", "consigne": "Choose the right translation of the verb in capitals. Use the three-question test for would.", "items": [{"before": "Il PLEUVAIT quand elle est sortie. → It ___ when she went out.", "opts": ["would rain", "was raining", "rained"], "a": 1, "after": "", "why": "Action en cours, en arrière-plan d'un autre événement."}, {"before": "Une lampe ÉCLAIRAIT le salon. → A lamp ___ the living room.", "opts": ["lit", "would light", "was lighting"], "a": 0, "after": "", "why": "Description du décor : prétérit simple."}, {"before": "Enfant, ma grand-mère me LISAIT une histoire chaque soir. → As a child, my grandmother ___ me a story every evening.", "opts": ["was reading", "would read", "reads"], "a": 1, "after": "", "why": "Habitude + verbe d'action + cadre passé : would possible (ou read, used to read)."}, {"before": "À l'époque, nous HABITIONS à Lyon. → In those days, we ___ in Lyon.", "opts": ["would live", "were living", "used to live"], "a": 2, "after": "", "why": "État : jamais would (lived est aussi correct)."}, {"before": "Elle savait qu'il MENTAIT. → She knew he ___.", "opts": ["was lying", "would lie", "lies"], "a": 0, "after": "", "why": "Discours indirect, action en cours."}, {"before": "Si j'AVAIS le temps, je relirais ma copie. → If I ___ time, I would reread my paper.", "opts": ["would have", "had", "was having"], "a": 1, "after": "", "why": "Après if : prétérit ; would va dans la principale."}, {"before": "Il disait qu'il VIENDRAIT. → He said he ___.", "opts": ["came", "would come", "was coming"], "a": 1, "after": "", "why": "Ici would traduit le conditionnel (futur dans le passé), pas l'imparfait."}, {"before": "Tous les dimanches, il ALLAIT au marché. → Every Sunday, he ___ to the market.", "opts": ["would go", "was going", "would be going"], "a": 0, "after": "", "why": "Habitude + verbe d'action : would go (ou went)."}, {"before": "Elle REGARDAIT par la fenêtre lorsqu'elle le vit. → She ___ out of the window when she saw him.", "opts": ["would look", "looked", "was looking"], "a": 2, "after": "", "why": "Action en cours, interrompue."}, {"before": "Il AVAIT les yeux bleus. → He ___ blue eyes.", "opts": ["would have", "had", "was having"], "a": 1, "after": "", "why": "État : prétérit simple, jamais would ni be + -ing."}]}, {"id": "ex2", "title": "Exercise 2 – Correct your own sentences", "type": "translate", "consigne": "These sentences come from your draft. Rewrite them without would (and correct anything else you can). Then compare.", "items": [{"q": "An office would be in the bedroom's center.", "m": "A desk stood in the middle of the bedroom.", "why": "bureau (meuble) = desk ; description = prétérit simple."}, {"q": "A small [dust] would cover the blotting pad.", "m": "A fine layer of dust covered the blotting pad.", "why": "pas de blanc : dust ; prétérit simple."}, {"q": "But there is no paper which would stray.", "m": "But there were no papers lying around.", "why": "récit au passé : were ; traîner = lie around."}, {"q": "As she would pass, a summary evening, on the tramway…", "m": "As she was riding along the embankment in a tram one summer evening…", "why": "action en cours : was riding ; summer (pas summary) ; les quais = the embankment."}, {"q": "…the women, [whose hat] would slip askew.", "m": "…the woman, whose hat had slipped askew.", "why": "woman (une seule) ; dont = whose ; pas de blanc."}]}, {"id": "ex3", "title": "Exercise 3 – His, her, its or their?", "type": "choice", "consigne": "Choose the right possessive. Ask yourself: who is the owner?", "items": [{"before": "Anna a perdu son stylo. → Anna lost ___ pen.", "opts": ["his", "her", "its"], "a": 1, "after": "", "why": ""}, {"before": "Jérôme a oublié sa valise. → Jérôme forgot ___ suitcase.", "opts": ["his", "her", "its"], "a": 0, "after": "", "why": "Le possesseur est un homme."}, {"before": "Sa main (à elle) s'est raidie. → ___ hand stiffened.", "opts": ["His", "Her", "Its"], "a": 1, "after": "", "why": ""}, {"before": "Elle a reconnu son mari. → She recognised ___ husband.", "opts": ["his", "her", "their"], "a": 1, "after": "", "why": ""}, {"before": "Le bureau et son tiroir. → The desk and ___ drawer.", "opts": ["his", "her", "its"], "a": 2, "after": "", "why": "Une chose : its (sans apostrophe)."}, {"before": "Les candidats ont rendu leurs copies. → The candidates handed in ___ papers.", "opts": ["his", "their", "theirs"], "a": 1, "after": "", "why": ""}, {"before": "Il a repassé la robe de sa sœur. → He ironed ___ sister's dress.", "opts": ["his", "her", "its"], "a": 0, "after": "", "why": "Le possesseur de la sœur est « il »."}, {"before": "Chacun a ses habitudes. → Everyone has ___ habits.", "opts": ["his", "its", "their"], "a": 2, "after": "", "why": "Après everyone : their."}]}, {"id": "ex4", "title": "Exercise 4 – False friends", "type": "gap", "wide": true, "consigne": "Translate the word in capitals (with a or the if needed). Careful with the context!", "items": [{"before": "Elle travaille dans un BUREAU à la Défense. → She works in", "after": "", "a": ["an office", "office"], "why": ""}, {"before": "Il y avait un BUREAU en chêne contre le mur. → There was an oak", "after": "", "a": ["desk"], "why": "Le meuble : desk."}, {"before": "Elle s'est assise dans un COIN de la pièce. → She sat in a", "after": "", "a": ["corner"], "why": "A coin = une pièce de monnaie."}, {"before": "Le train part du QUAI 4. → The train leaves from", "after": "", "a": ["platform 4", "platform four"], "why": ""}, {"before": "Ils se promenaient sur les QUAIS de la Seine. → They walked along the", "after": "", "a": ["banks", "embankment", "quays", "river banks"], "why": "Les quais d'un fleuve : the banks, the embankment, the quays."}, {"before": "Il pleure sur un BANC. → He is crying on a", "after": "", "a": ["bench"], "why": ""}, {"before": "Il a trouvé un INDICE. → He found a", "after": "", "a": ["clue"], "why": ""}, {"before": "Elle agitait son ÉVENTAIL. → She was waving her", "after": "", "a": ["fan"], "why": "An umbrella = un parapluie."}]}, {"id": "ex5", "title": "Exercise 5 – Never leave a blank: find a fallback", "type": "translate", "consigne": "Write the best translation you can, then a simpler “emergency” version you could use if you were stuck. Then compare.", "items": [{"q": "une fine poussière couvrait le sous-main", "m": "Best: a fine layer of dust covered the blotting pad. Emergency: there was dust on the blotting pad.", "why": "description = prétérit simple."}, {"q": "Elle tira le tiroir du bureau.", "m": "Best: She pulled open the desk drawer. Emergency: She opened the desk.", "why": "le mot plus général sauve la phrase."}, {"q": "un humble gant de filoselle noire", "m": "Best: a humble black silk-floss glove. Emergency: a cheap black glove.", "why": "utiliser la note du sujet (silk-floss)."}, {"q": "son regard se fixe au loin", "m": "Best: her gaze fixed on some distant point. Emergency: she stared into the distance.", "why": "paraphrase."}, {"q": "recomposer les détails", "m": "Best: piecing the details back together. Emergency: imagining the details again.", "why": "verbe simple."}, {"q": "une femme dont le chapeau chavirait", "m": "Best: a woman whose hat had slipped askew. Emergency: a woman whose hat was crooked.", "why": "dont = whose ; note du sujet (slip askew)."}, {"q": "elle tirait hâtivement de son jupon un gros mouchoir blanc", "m": "Best: who was hastily pulling a large white handkerchief out of her petticoat. Emergency: who quickly took a big white handkerchief out of her skirt.", "why": "action en cours : was pulling ; jupon = petticoat."}]}, {"id": "ex6", "title": "Exercise 6 – Understand before translating", "type": "translate", "consigne": "Explain each phrase in simple French, then translate it. Then compare.", "items": [{"q": "Celui qui habitait là n'était guère méfiant.", "m": "La personne qui vivait là ne se méfiait pas beaucoup. → Whoever lived here was hardly the suspicious type.", "why": "guère = pas beaucoup ; méfiant est un adjectif (suspicious, wary)."}, {"q": "Sa main s'est brusquement raidie.", "m": "Sa main est devenue raide d'un coup. → Her hand suddenly stiffened.", "why": "se raidir = stiffen (pas fidget)."}, {"q": "Son attention lui échappe.", "m": "Elle n'arrive plus à se concentrer. → Her attention wanders.", "why": "le sujet est « son attention »."}, {"q": "Elle avait cru voir…", "m": "Elle a eu l'impression de voir… → She thought she saw…", "why": "croire voir = think one sees."}, {"q": "…penché vers une jeune femme…", "m": "Il se penchait vers une jeune femme. → …bending over / leaning towards a young woman…", "why": "ne pas omettre."}, {"q": "Sa cruelle imagination s'était plu à en recomposer les détails.", "m": "Elle avait pris plaisir à imaginer les détails. → Her cruel imagination had delighted in piecing together the details.", "why": "se plaire à = take pleasure in, delight in + V-ing."}]}, {"id": "ex8", "title": "Exercise 8 – Order of adjectives", "type": "gap", "wide": true, "consigne": "Put the words in the right order, then translate the last three phrases.", "items": [{"before": "glove / silk / black / shabby → a", "after": "", "a": ["shabby black silk glove"], "why": "opinion, couleur, matière."}, {"before": "handkerchief / white / large → a", "after": "", "a": ["large white handkerchief"], "why": "taille, couleur."}, {"before": "table / wooden / round / old → an", "after": "", "a": ["old round wooden table"], "why": "âge, forme, matière."}, {"before": "woman / young / French / elegant → an", "after": "", "a": ["elegant young French woman"], "why": "opinion, âge, origine."}, {"before": "bag / leather / brown / small → a", "after": "", "a": ["small brown leather bag"], "why": ""}, {"before": "house / stone / beautiful / old → a", "after": "", "a": ["beautiful old stone house"], "why": ""}, {"before": "un vieux manteau noir en laine → an", "after": "", "a": ["old black woollen coat", "old black wool coat", "old black woolen coat"], "why": ""}, {"before": "une petite boîte ronde en métal → a", "after": "", "a": ["small round metal box", "little round metal box", "small round tin"], "why": ""}, {"before": "une belle robe de soirée rouge → a", "after": "", "a": ["beautiful red evening dress", "lovely red evening dress", "beautiful red evening gown"], "why": "evening = fonction, collé au nom."}]}, {"id": "ex7", "title": "Exercise 7 – Translate the whole passage again", "type": "translate", "consigne": "Take your exam paper and translate the whole passage again (45 minutes), then reread it for 10 minutes with the checklist below. Then compare.", "items": [{"q": "Roger Martin du Gard, Les Thibault – the passage from your mock exam.", "m": "A desk stood in the middle of the bedroom; a fine layer of dust covered the blotting pad, but there were no papers lying around, no address, no clue. […] Whoever lived here was hardly the suspicious type. She pulled open the desk drawer: a pile of letters, a few photographs, a fan and, in one corner, crumpled into a ball, a humble black silk-floss glove… Her hand suddenly stiffened on the edge of the table. A memory came over her, her attention drifted, and her gaze fixed on some distant point… Two years earlier, as she was riding along the embankment in a tram one summer evening, she had thought she saw – she had sat bolt upright – she had recognised Jérôme, her husband, with a woman, yes, bending over a young woman who was crying on a bench! And a hundred times since then, her cruel imagination, working away at that split-second vision, had delighted in piecing together the details: the vulgar grief of the woman, whose hat had slipped askew, and who was hastily pulling a large white handkerchief out of her petticoat.", "why": "Celui qui → Whoever ; il y a deux ans dans un récit au passé → two years earlier (pas ago) ; elle s'était dressée (assise dans le tram) → sat bolt upright ; présent de narration rendu au prétérit (le présent est possible, mais plus risqué)."}]}];
+/* ---------- Outils ---------- */
+const store = {
+  get(k) { try { return JSON.parse(localStorage.getItem('thib-' + k)); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem('thib-' + k, JSON.stringify(v)); } catch (e) {} },
+  clear() { try { Object.keys(localStorage).filter(k => k.startsWith('thib-')).forEach(k => localStorage.removeItem(k)); } catch (e) {} },
+};
+function norm(s) {
+  return (s || '').toLowerCase()
+    .replace(/[‘’ʼ`´]/g, "'").replace(/[“”]/g, '"')
+    .replace(/\bcan't\b/g, 'cannot').replace(/\bcan not\b/g, 'cannot')
+    .replace(/\bdon't\b/g, 'do not').replace(/\bdoesn't\b/g, 'does not').replace(/\bdidn't\b/g, 'did not')
+    .replace(/\bisn't\b/g, 'is not').replace(/\baren't\b/g, 'are not').replace(/\bwon't\b/g, 'will not')
+    .replace(/\bit's\b/g, 'it is').replace(/\bshouldn't\b/g, 'should not').replace(/\bcouldn't\b/g, 'could not')
+    .replace(/[.,;:!?"()]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const scores = {};
+
+/* ---------- Rendu ---------- */
+function render(ex) {
+  const box = document.getElementById(ex.id);
+  const saved = store.get(ex.id) || {};
+  let h = `<h3>${ex.title}</h3><p class="consigne">${ex.consigne}</p><ol class="items">`;
+  ex.items.forEach((it, i) => {
+    const v = saved[i];
+    if (ex.type === 'rewrite') {
+      const val = v != null ? v : (ex.prefill ? it.start : '');
+      h += `<li data-i="${i}"><span class="prompt">${esc(it.q)}</span>
+        <input type="text" autocomplete="off" spellcheck="false" value="${esc(val)}"><div class="fb"></div></li>`;
+    } else if (ex.type === 'choice') {
+      h += `<li data-i="${i}">${esc(it.before)}<span class="choices">` +
+        it.opts.map((o, j) => `<label><input type="radio" name="${ex.id}-${i}" value="${j}" ${v == j ? 'checked' : ''}><span>${esc(o)}</span></label>`).join('') +
+        `</span>${esc(it.after)}<div class="fb"></div></li>`;
+    } else if (ex.type === 'gap') {
+      h += `<li data-i="${i}">${esc(it.before)} ${it.hint ? `<em>${esc(it.hint)}</em>` : ''}
+        <input type="text" class="gap" ${ex.wide ? 'style="width:12rem"' : ''} autocomplete="off" spellcheck="false" value="${esc(v || '')}"> ${esc(it.after)}<div class="fb"></div></li>`;
+    } else if (ex.type === 'article') {
+      let s = '';
+      it.parts.forEach((p, k) => {
+        s += esc(p);
+        if (k < it.parts.length - 1) {
+          const cur = v ? v[k] : '';
+          const cap = k === 0 && p === '';
+          s += `<select data-k="${k}"><option value="">…</option><option value="Ø" ${cur === 'Ø' ? 'selected' : ''}>Ø</option><option value="the" ${cur === 'the' ? 'selected' : ''}>${cap ? 'The' : 'the'}</option></select>`;
+        }
+      });
+      h += `<li data-i="${i}">${s}<div class="fb"></div></li>`;
+    } else if (ex.type === 'translate') {
+      h += `<li data-i="${i}"><span class="prompt">${esc(it.q)}</span>
+        <textarea spellcheck="false">${esc(v || '')}</textarea>
+        <div class="model"><div>${it.m}</div><div class="why">Points to check: ${it.why}</div></div></li>`;
+    }
+  });
+  h += '</ol><div class="bar">';
+  if (ex.type === 'translate') {
+    h += `<button data-act="show">Show a suggested translation</button><button class="ghost" data-act="reset">Clear</button>`;
+  } else {
+    h += `<button data-act="check">Check</button><button class="ghost" data-act="solution">Show answers</button><button class="ghost" data-act="reset">Clear</button><span class="score"></span>`;
+  }
+  h += '</div>';
+  box.innerHTML = h;
+
+  box.addEventListener('input', () => save(ex));
+  box.addEventListener('change', () => save(ex));
+  box.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); check(ex); } });
+  box.querySelector('.bar').addEventListener('click', e => {
+    const act = e.target.dataset.act; if (!act) return;
+    if (act === 'check') check(ex);
+    if (act === 'solution') check(ex, true);
+    if (act === 'show') box.querySelectorAll('.model').forEach(m => m.classList.toggle('show'));
+    if (act === 'reset') { store.set(ex.id, {}); delete scores[ex.id]; render(ex); updateTotal(); }
+  });
+}
+
+function read(ex, li) {
+  if (ex.type === 'rewrite' || ex.type === 'gap') return li.querySelector('input').value;
+  if (ex.type === 'translate') return li.querySelector('textarea').value;
+  if (ex.type === 'choice') { const r = li.querySelector('input:checked'); return r ? +r.value : null; }
+  if (ex.type === 'article') return [...li.querySelectorAll('select')].map(s => s.value);
+}
+function save(ex) {
+  const box = document.getElementById(ex.id), data = {};
+  box.querySelectorAll('li[data-i]').forEach(li => data[li.dataset.i] = read(ex, li));
+  store.set(ex.id, data);
+}
+
+function check(ex, reveal = false) {
+  const box = document.getElementById(ex.id);
+  let ok = 0;
+  box.querySelectorAll('li[data-i]').forEach(li => {
+    const it = ex.items[li.dataset.i], v = read(ex, li), fb = li.querySelector('.fb');
+    let good = false, expected = '', hint = '';
+    if (ex.type === 'rewrite') {
+      good = it.a.some(a => norm(a) === norm(v));
+      expected = it.a[0];
+      if (ex.noQuestionMark && /\?\s*$/.test(v)) { good = false; hint = 'Pas de point d’interrogation : ce n’est pas une question.'; }
+      if (ex.needQuestionMark && good && !/\?\s*$/.test(v)) hint = 'N’oublie pas le point d’interrogation.';
+    } else if (ex.type === 'gap') {
+      good = it.a.some(a => norm(a) === norm(v)); expected = it.a.join(' / ');
+    } else if (ex.type === 'choice') {
+      good = v === it.a; expected = it.opts[it.a];
+    } else if (ex.type === 'article') {
+      good = it.a.every((a, k) => v[k] === a); expected = it.a.join(' … ');
+    }
+    if (good) ok++;
+    li.classList.toggle('ok', good); li.classList.toggle('ko', !good);
+    const empty = v == null || (typeof v === 'string' && !v.trim()) || (Array.isArray(v) && v.some(x => !x));
+    if (good) fb.innerHTML = `<span class="good">✓ Correct</span>` + (it.why ? ` – ${it.why}` : '') + (hint ? `<span class="hint">${hint}</span>` : '');
+    else if (reveal || !empty) fb.innerHTML = `<span class="bad">✗</span> ${reveal || !empty ? 'Expected answer: <b>' + esc(expected) + '</b>' : ''}` + (it.why ? ` – ${it.why}` : '') + (hint ? `<span class="hint">${hint}</span>` : '');
+    else fb.innerHTML = `<span class="bad">Not answered</span>`;
+  });
+  scores[ex.id] = [ok, ex.items.length];
+  box.querySelector('.score').textContent = `${ok} / ${ex.items.length}`;
+  updateTotal();
+}
+function updateTotal() {
+  const v = Object.values(scores);
+  if (!v.length) { document.getElementById('total').textContent = 'Total score: –'; return; }
+  const ok = v.reduce((a, b) => a + b[0], 0), n = v.reduce((a, b) => a + b[1], 0);
+  document.getElementById('total').textContent = `Total score (checked exercises): ${ok} / ${n}`;
+}
+
+/* Listes de méthode */
+document.querySelectorAll('.checklist').forEach(ul => {
+  const k = ul.dataset.key, saved = store.get(k) || [];
+  const boxes = ul.querySelectorAll('input');
+  boxes.forEach((b, i) => { b.checked = !!saved[i]; b.addEventListener('change', () => store.set(k, [...boxes].map(x => x.checked))); });
+});
+
+EX.forEach(render);
+document.getElementById('resetAll').addEventListener('click', () => {
+  if (!confirmReset()) return;
+  store.clear(); for (const k in scores) delete scores[k];
+  EX.forEach(render); document.querySelectorAll('.checklist input').forEach(b => b.checked = false); updateTotal();
+});
+function confirmReset() {
+  const b = document.getElementById('resetAll');
+  if (b.dataset.armed) { delete b.dataset.armed; b.textContent = 'Clear all'; return true; }
+  b.dataset.armed = '1'; b.textContent = 'Click again to confirm';
+  setTimeout(() => { delete b.dataset.armed; b.textContent = 'Clear all'; }, 3000);
+  return false;
+}
+</script>
+</body>
+</html>
