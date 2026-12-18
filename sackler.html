@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Translation into English – The Sackler family (Patrick Radden Keefe)</title>
+<style>
+  :root {
+    --ink: #1d2733; --muted: #5b6776; --line: #d9dee5; --paper: #fbfaf7;
+    --accent: #1f4e79; --accent-soft: #e8f0f8; --ok: #1e7a46; --ok-soft: #e4f4ea;
+    --ko: #b3261e; --ko-soft: #fbe9e7; --warn: #8a5a00;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+    font: 17px/1.55 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  header { background: var(--accent); color: #fff; padding: 2.2rem 1.2rem 1.6rem; }
+  header .wrap { max-width: 860px; margin: 0 auto; }
+  header h1 { margin: 0 0 .4rem; font-size: 1.7rem; line-height: 1.2; font-weight: 600; }
+  header p { margin: 0; opacity: .9; font-size: .98rem; }
+  nav { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid var(--line); }
+  nav .wrap { max-width: 860px; margin: 0 auto; display: flex; gap: .3rem; overflow-x: auto; padding: .5rem 1rem; }
+  nav a { font: 600 .82rem/1 system-ui, sans-serif; color: var(--accent); text-decoration: none;
+    padding: .45rem .7rem; border-radius: 99px; white-space: nowrap; background: var(--accent-soft); }
+  nav a:hover { background: #d5e3f1; }
+  main { max-width: 860px; margin: 0 auto; padding: 1rem 1rem 4rem; }
+  section { margin-top: 2.4rem; scroll-margin-top: 3.5rem; }
+  h2 { font-size: 1.35rem; margin: 0 0 .8rem; color: var(--accent); }
+  .rule { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: .9rem 1.1rem;
+    border-radius: 0 8px 8px 0; margin-bottom: 1.2rem; }
+  .rule p { margin: .35rem 0; }
+  .rule .ds { margin-top: .6rem; padding-top: .6rem; border-top: 1px dashed #b8c8da; }
+  .tag { font: 700 .72rem/1 system-ui, sans-serif; background: var(--accent); color: #fff; padding: .2rem .4rem;
+    border-radius: 4px; vertical-align: 2px; margin-right: .3rem; }
+  table.ref { border-collapse: collapse; width: 100%; margin: .6rem 0 0; font-size: .95rem; background: #fff; }
+  table.ref th, table.ref td { border: 1px solid var(--line); padding: .4rem .6rem; text-align: left; vertical-align: top; }
+  table.ref th { background: #eef2f6; font-family: system-ui, sans-serif; font-size: .85rem; }
+  .ex { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.1rem 1.1rem; margin-bottom: 1.4rem; }
+  .ex h3 { margin: 0 0 .25rem; font-size: 1.05rem; }
+  .ex .consigne { margin: 0 0 .8rem; color: var(--muted); font-style: italic; }
+  ol.items { margin: 0; padding-left: 1.6rem; }
+  ol.items > li { margin: .7rem 0; padding-left: .2rem; }
+  .prompt { display: block; margin-bottom: .3rem; }
+  input[type=text] { width: 100%; font: inherit; font-size: 1rem; padding: .45rem .6rem; border: 1px solid #b9c2cd;
+    border-radius: 6px; background: #fff; color: var(--ink); }
+  input[type=text].gap { width: 9rem; display: inline-block; padding: .2rem .4rem; margin: 0 .2rem; }
+  textarea { width: 100%; font: inherit; font-size: 1rem; padding: .5rem .6rem; border: 1px solid #b9c2cd;
+    border-radius: 6px; min-height: 4.2rem; resize: vertical; }
+  input:focus, textarea:focus, select:focus { outline: 2px solid #8fb3d6; outline-offset: 1px; }
+  .choices { display: inline-flex; gap: .3rem; flex-wrap: wrap; }
+  .choices label { font-family: system-ui, sans-serif; font-size: .9rem; border: 1px solid #b9c2cd; border-radius: 99px;
+    padding: .2rem .7rem; cursor: pointer; background: #fff; user-select: none; }
+  .choices input { position: absolute; opacity: 0; pointer-events: none; }
+  .choices input:checked + span { font-weight: 700; }
+  .choices label:has(input:checked) { background: var(--accent); color: #fff; border-color: var(--accent); }
+  select { font: inherit; font-size: .95rem; padding: .15rem .3rem; border: 1px solid #b9c2cd; border-radius: 6px; background: #fff; margin: 0 .15rem; }
+  li.ok input[type=text], li.ok select { border-color: var(--ok); background: var(--ok-soft); }
+  li.ko input[type=text], li.ko select { border-color: var(--ko); background: var(--ko-soft); }
+  li.ok .choices label:has(input:checked) { background: var(--ok); border-color: var(--ok); }
+  li.ko .choices label:has(input:checked) { background: var(--ko); border-color: var(--ko); }
+  .fb { font-family: system-ui, sans-serif; font-size: .88rem; margin-top: .3rem; }
+  .fb .good { color: var(--ok); font-weight: 600; }
+  .fb .bad { color: var(--ko); font-weight: 600; }
+  .fb .hint { color: var(--warn); display: block; margin-top: .15rem; }
+  .bar { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin-top: 1rem; }
+  button { font: 600 .9rem/1 system-ui, sans-serif; padding: .6rem 1rem; border-radius: 6px; border: 1px solid var(--accent);
+    background: var(--accent); color: #fff; cursor: pointer; }
+  button.ghost { background: #fff; color: var(--accent); }
+  button:hover { filter: brightness(1.08); }
+  .score { font: 700 .95rem system-ui, sans-serif; margin-left: auto; }
+  .model { display: none; margin-top: .5rem; padding: .6rem .8rem; background: #f4f7fa; border-radius: 6px; font-size: .95rem; }
+  .model.show { display: block; }
+  .model .why { color: var(--muted); font-size: .88rem; font-family: system-ui, sans-serif; }
+  .checklist { list-style: none; padding: 0; margin: .4rem 0 0; }
+  .checklist li { margin: .45rem 0; }
+  .checklist label { display: flex; gap: .55rem; align-items: flex-start; cursor: pointer; }
+  .checklist input { margin-top: .35rem; width: 1rem; height: 1rem; flex: none; }
+  .total { position: sticky; bottom: 0; background: #fff; border-top: 1px solid var(--line); padding: .6rem 1rem;
+    font: 600 .9rem system-ui, sans-serif; text-align: center; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 1rem 2rem; }
+  em.en { font-style: italic; }
+  @media (max-width: 560px) { body { font-size: 16px; } header h1 { font-size: 1.4rem; } input[type=text].gap { width: 7rem; } }
+
+  details.box { background:#fff; border:1px solid var(--line); border-radius:10px; margin:.8rem 0; }
+  details.box summary { cursor:pointer; padding:.7rem 1rem; font-weight:600; color:var(--accent); }
+  details.box .body { padding:0 1rem 1rem; overflow-x:auto; }
+  .back { color:#fff; font:600 .85rem system-ui,sans-serif; display:inline-block; margin-bottom:.6rem; opacity:.9; }
+  .source { background:#fff; border:1px solid var(--line); border-radius:10px; padding:.9rem 1.1rem; }
+  .source p { margin:.5rem 0; } .source .out { color:var(--muted); }
+  td.b { background:#eef3f8; } td.k { background:var(--ko-soft); font-style:italic; }
+  #ex4 textarea { min-height:14rem; }
+  .note { color:var(--muted); font-size:.92rem; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="back" href="index.html">← All pages</a>
+  <h1>Translation into English – The Sackler family (Patrick Radden Keefe)</h1>
+  <p>Read the points to watch, do the exercises, translate the text, and only then open the tables at the end of the page.</p>
+</div></header>
+<nav><div class="wrap">
+  <a href="#s1">1. Le texte</a><a href="#s2">2. Points à surveiller</a><a href="#s3">3. Exercises</a><a href="#s4">4. Difficultés</a><a href="#s5">5. Les originaux</a>
+</div></nav>
+<main>
+<section id="s1">
+  <h2>1. Le texte</h2>
+  <div class="source"><p>C'est une famille d'immigrés comme des milliers d'autres. Au début du XXe siècle, Sophie Greenberg est venue de Pologne chercher le rêve américain à New York. Elle y a trouvé Isaac Sackler, arrivé de Galicie. Tous deux auront trois enfants : Arthur, Mortimer et Raymond. Et malgré quelques revers de fortune, le couple aura une fierté : transmettre à leurs fils un nom sans tache. Un petit siècle et trois générations plus tard, ce nom est honni dans le pays et un membre du Congrès a dit n'être « pas sûr de connaître une famille en Amérique qui soit plus infâme »… Entre les deux, l'érection d'un empire pharmaceutique et les milliards apportés par l'OxyContin, l'un des opioïdes qui a tué près de 500 000 Américains en vingt ans, selon les autorités sanitaires.</p>
+  <p>C'est l'histoire de cette famille que nous raconte le journaliste américain Patrick Radden Keefe, dans un ouvrage magistral et extrêmement documenté. « On trouve beaucoup d'excellents ouvrages sur la crise des opioïdes, confesse l'auteur. Je souhaitais toutefois écrire une histoire d'un genre différent, une saga dépeignant trois générations d'une dynastie familiale et la façon dont cette dynastie avait changé le monde, une histoire qui parlerait d'ambition, de philanthropie, de crime et d'impunité, de corruption des institutions, de pouvoir et d'appât du gain. »</p></div>
+</section>
+<section id="s2">
+  <h2>2. Points à surveiller</h2>
+  <div class="rule"><p><b>Les temps.</b> Pour chaque verbe, demande-toi quelle est sa valeur avant de choisir le temps anglais.</p>
+  <ul><li><b>Le passé composé du récit</b> (<em>est venue, a trouvé</em>) : récit terminé → prétérit simple.</li>
+  <li><b>Le futur du récit</b> (<em>auront, aura</em>) : le journaliste se place en 1900 et regarde vers l'avenir. C'est un futur dans le passé, et <b>c'est ici que <em>would</em> est juste</b>. (Rappel : <em>would</em> traduit le conditionnel et le futur dans le passé, pas l'imparfait de description.)</li>
+  <li><b>Le participe</b> <em>arrivé de Galicie</em> : il est arrivé avant leur rencontre → plus-que-parfait.</li>
+  <li><b>Le présent</b> <em>est honni</em> : c'est vrai aujourd'hui → présent.</li>
+  <li><b>Une période qui va jusqu'à aujourd'hui</b> (<em>a tué … en vingt ans</em>) → <em>present perfect</em>.</li></ul></div>
+  <div class="rule"><p><b>Les phrases à reconstruire.</b></p>
+  <ul><li><b>La phrase sans verbe</b> : <em>Entre les deux, l'érection d'un empire…</em> Une phrase anglaise a besoin d'un verbe.</li>
+  <li><b>La mise en relief</b> : <em>C'est l'histoire de cette famille que nous raconte…</em> Remets l'ordre sujet – verbe – complément.</li>
+  <li><b>Le discours rapporté</b> : <em>a dit n'être « pas sûr… »</em> → un sujet et un verbe conjugué.</li>
+  <li><b>La proposition en wh-</b> : <em>la façon dont cette dynastie avait changé le monde</em> → <em>how</em> + ordre SVO conservé, sans auxiliaire devant le sujet : ce n'est pas une question.</li></ul></div>
+  <div class="rule"><p><b>Les détails qui coûtent.</b></p>
+  <ul><li><em>500,000</em> (virgule pour les milliers) ; majuscules : <em>Congress, Americans, the American Dream, OxyContin</em>.</li>
+  <li>Pas d'article devant les noms abstraits pris dans un sens général : <em>ambition, philanthropy, crime, power, greed</em>.</li>
+  <li><em>leurs fils</em> → <em>their sons</em> ; guillemets anglais “ ”.</li>
+  <li><b>Mots qui piègent</b> : <em>érection, honni, infâme, ouvrage, magistral, documenté, confesse, appât du gain, sans tache, autorités sanitaires, histoire, un petit siècle</em>.</li></ul></div>
+</section>
+<section id="s3">
+  <h2>3. Exercises</h2>
+  <div class="ex" id="ex1"></div><div class="ex" id="ex2"></div><div class="ex" id="ex3"></div><div class="ex" id="ex4"></div>
+  <div class="ex"><h3>Checklist for your reread</h3><ul class="checklist" data-key="check4">
+  <li><label><input type="checkbox"><span>No blanks, no invented words.</span></label></li>
+  <li><label><input type="checkbox"><span><em>would</em> only for the future seen from the past (<em>auront, aura</em>) and the conditional (<em>parlerait</em>).</span></label></li>
+  <li><label><input type="checkbox"><span>Every sentence has a subject and a verb.</span></label></li>
+  <li><label><input type="checkbox"><span><em>how</em> + subject + verb, with no auxiliary in front of the subject.</span></label></li>
+  <li><label><input type="checkbox"><span><em>500,000</em>, capitals, English quotation marks.</span></label></li>
+  <li><label><input type="checkbox"><span>No article in front of abstract nouns used in a general sense.</span></label></li></ul></div>
+</section>
+<section id="s4">
+  <h2>4. Les difficultés, phrase par phrase</h2>
+  <p><em>To open after the exercises.</em></p>
+  <details class="box"><summary>Le tableau des difficultés (traduction naturelle, solution de secours, calque à éviter)</summary><div class="body"><table class="ref"><tr><th>Texte</th><th>Traduction naturelle</th><th>Si tu ne connais pas</th><th>À éviter</th></tr><tr><td><em>C'est une famille d'immigrés comme des milliers d'autres.</em></td><td>They were an immigrant family like thousands of others.</td><td class="b">This is the story of an immigrant family.</td><td class="k">a family of immigrants like thousands others</td></tr><tr><td><em>Au début du XXe siècle</em></td><td>In the early twentieth century</td><td class="b">Around 1900</td><td class="k">At the beginning of the XXth century</td></tr><tr><td><em>est venue de Pologne chercher le rêve américain à New York</em></td><td>came from Poland to New York in search of the American Dream</td><td class="b">left Poland for New York, hoping for a better life</td><td class="k">came from Poland to search the American dream</td></tr><tr><td><em>Elle y a trouvé Isaac Sackler, arrivé de Galicie.</em></td><td>There she met Isaac Sackler, who had come from Galicia.</td><td class="b">In New York she met Isaac Sackler, another immigrant.</td><td class="k">She found there Isaac Sackler, arrived from Galicia</td></tr><tr><td><em>Tous deux auront trois enfants</em></td><td>The couple would have three children</td><td class="b">They had three children</td><td class="k">All two will have</td></tr><tr><td><em>malgré quelques revers de fortune</em></td><td>despite a few reversals of fortune / setbacks</td><td class="b">despite some difficult times</td><td class="k">despite some reverses of fortune</td></tr><tr><td><em>le couple aura une fierté : transmettre à leurs fils un nom sans tache</em></td><td>the couple would have one source of pride: passing on an unblemished name to their sons</td><td class="b">they were proud to give their sons a good name</td><td class="k">will have a pride: transmit to their sons a name without stain</td></tr><tr><td><em>Un petit siècle et trois générations plus tard</em></td><td>Barely a century and three generations later</td><td class="b">About a hundred years later</td><td class="k">A small century</td></tr><tr><td><em>ce nom est honni dans le pays</em></td><td>that name is reviled across the country</td><td class="b">everyone in America hates that name</td><td class="k">is honnied</td></tr><tr><td><em>un membre du Congrès a dit n'être « pas sûr de connaître une famille en Amérique qui soit plus infâme »</em></td><td>a member of Congress said he was “not sure” he knew of any family in America “more evil”</td><td class="b">a congressman said it was probably the worst family in America</td><td class="k">said not to be sure to know ; more infamous</td></tr><tr><td><em>Entre les deux, l'érection d'un empire pharmaceutique</em></td><td>In between came the building of a pharmaceutical empire</td><td class="b">In the meantime, they built a pharmaceutical empire</td><td class="k">the erection of</td></tr><tr><td><em>et les milliards apportés par l'OxyContin</em></td><td>and the billions brought in by OxyContin</td><td class="b">and made billions with OxyContin</td><td class="k">the billions brought by the OxyContin</td></tr><tr><td><em>l'un des opioïdes qui a tué près de 500 000 Américains en vingt ans, selon les autorités sanitaires</em></td><td>one of the opioids that, according to the health authorities, have killed nearly 500,000 Americans in twenty years</td><td class="b">a drug that has killed about half a million Americans</td><td class="k">500 000 ; sanitary authorities</td></tr><tr><td><em>C'est l'histoire de cette famille que nous raconte le journaliste américain Patrick Radden Keefe</em></td><td>It is this family's story that American journalist Patrick Radden Keefe tells</td><td class="b">Patrick Radden Keefe, an American journalist, tells their story</td><td class="k">It is the history of this family that tells us the journalist</td></tr><tr><td><em>dans un ouvrage magistral et extrêmement documenté</em></td><td>in a masterly, meticulously researched book</td><td class="b">in a brilliant, very detailed book</td><td class="k">a magistral and extremely documented work</td></tr><tr><td><em>On trouve beaucoup d'excellents ouvrages…, confesse l'auteur.</em></td><td>“There are many excellent books…,” the author admits.</td><td class="b">“Many good books…,” says the author.</td><td class="k">One finds ; confesses the author</td></tr><tr><td><em>Je souhaitais toutefois écrire une histoire d'un genre différent</em></td><td>But I wanted to write a different kind of story</td><td class="b">However, I wanted to write another type of story</td><td class="k">a story of a different genre</td></tr><tr><td><em>une saga dépeignant trois générations d'une dynastie familiale</em></td><td>a saga depicting three generations of a family dynasty</td><td class="b">a saga about three generations of one family</td><td class="k">a saga depainting</td></tr><tr><td><em>et la façon dont cette dynastie avait changé le monde</em></td><td>and how that dynasty had changed the world</td><td class="b">and its impact on the world</td><td class="k">the way how had this dynasty changed</td></tr><tr><td><em>une histoire qui parlerait d'ambition, …, de corruption des institutions, de pouvoir et d'appât du gain</em></td><td>a story that would be about ambition, …, the corruption of institutions, power and greed</td><td class="b">a story about ambition, crime, power and money</td><td class="k">would speak of the ambition ; the appetite of gain</td></tr></table>
+  <p class="note"><em>Galicie</em> → <em>Galicia</em> : ici la région d'Europe centrale (aujourd'hui entre la Pologne et l'Ukraine), pas la Galice espagnole. <em>passing on</em> : après les deux-points, la forme en -ing joue le rôle d'un nom.</p></div></details>
+</section>
+<section id="s5">
+  <h2>5. Compare with the original</h2>
+  <p><em>To open after your translation.</em> Les deux citations du texte ont d'abord été dites ou écrites en anglais : le journaliste français les a traduites, et toi, tu les retraduis.</p>
+  <details class="box"><summary>Les originaux anglais et ce qu'ils montrent</summary><div class="body">
+  <table class="ref"><tr><th>Texte français</th><th>Original anglais</th><th>Traduction proposée</th></tr>
+  <tr><td>un membre du Congrès a dit n'être « pas sûr de connaître une famille en Amérique qui soit plus infâme »</td><td><em>“I'm not sure I'm aware of any family in America that's more evil than yours.”</em><br><span class="note">Representative Jim Cooper, House Oversight Committee hearing, December 2020.</span></td><td><em>a member of Congress said he was “not sure” he knew of any family in America “more evil”</em></td></tr>
+  <tr><td>« On trouve beaucoup d'excellents ouvrages sur la crise des opioïdes, confesse l'auteur. Je souhaitais toutefois écrire une histoire d'un genre différent, une saga dépeignant trois générations d'une dynastie familiale et la façon dont cette dynastie avait changé le monde, une histoire qui parlerait d'ambition, de philanthropie, de crime et d'impunité, de corruption des institutions, de pouvoir et d'appât du gain. »</td><td><em>“There are many good books about the opioid crisis. My intention was to tell a different kind of story, however, a saga about three generations of a family dynasty and the ways in which it changed the world, a story about ambition, philanthropy, crime and impunity, the corruption of institutions, power, and greed.”</em><br><span class="note">Patrick Radden Keefe, <em>Empire of Pain: The Secret History of the Sackler Dynasty</em>, New York, Doubleday, 2021. Quoted for educational purposes.</span></td><td><em>“There are many excellent books on the opioid crisis,” the author admits. “But I wanted to write a different kind of story, a saga depicting three generations of a family dynasty and how that dynasty had changed the world, a story that would be about ambition, philanthropy, crime and impunity, the corruption of institutions, power and greed.”</em></td></tr></table>
+  <p><b>Ce que montre la comparaison :</b></p><ul>
+  <li><b>Infâme = evil</b> : <em>infamous</em> aurait été un faux sens. Le subjonctif <em>qui soit</em> redevient un indicatif (<em>that's</em>), et après une idée négative : <em>any</em>.</li>
+  <li><b>L'original est souvent plus simple que le français</b> : <em>a saga about</em>, <em>a story about</em> (pas de verbe, pas de <em>would</em>). Quand une tournure française te paraît lourde, la version la plus simple est souvent la plus proche de l'anglais.</li>
+  <li><b>Le traducteur français a ajouté</b> : <em>good</em> → <em>excellents</em> ; <em>confesse l'auteur</em> vient du journaliste. <em>There are</em> pour <em>on trouve</em> était le bon réflexe.</li>
+  <li><b>Les temps</b> : <em>the ways in which it changed the world</em>. Le plus-que-parfait français vient de la concordance des temps ; l'anglais garde un simple prétérit.</li>
+  <li><b>Les collocations</b> : <em>tell a story</em> ; <em>My intention was to…</em> ; <em>however</em> au milieu de la phrase.</li>
+  <li><b>Les articles</b> : pas d'article devant les noms abstraits, mais <em>the corruption of institutions</em> (nom suivi d'un complément en <em>of</em>).</li>
+  <li><b>En concours</b>, on ne peut pas connaître l'original : il suffit de traduire le sens. Mais l'original montre quelles solutions un anglophone choisit naturellement.</li></ul></div></details>
+</section>
+</main>
+<div class="total" id="total">Total score: –</div>
+<footer>Your answers are saved in this browser. <button class="ghost" id="resetAll" style="margin-left:.4rem">Clear all</button></footer>
+<script>
+const EX = [{"id": "ex1", "title": "Exercise 1 – Which tense?", "type": "choice", "consigne": "Choose the right translation of the verb in capitals. Which ones take would?", "items": [{"before": "Sophie Greenberg EST VENUE de Pologne → Sophie Greenberg ___ from Poland", "opts": ["has come", "came", "would come"], "a": 1, "after": "", "why": "Récit terminé : prétérit simple."}, {"before": "Elle y A TROUVÉ Isaac Sackler → There she ___ Isaac Sackler", "opts": ["has found", "met", "would meet"], "a": 1, "after": "", "why": "Trouver quelqu'un = rencontrer : met."}, {"before": "Isaac Sackler, ARRIVÉ de Galicie → Isaac Sackler, who ___ from Galicia", "opts": ["had come", "has come", "came"], "a": 0, "after": "", "why": "Antériorité : plus-que-parfait."}, {"before": "Tous deux AURONT trois enfants → The couple ___ three children", "opts": ["will have", "would have", "have had"], "a": 1, "after": "", "why": "Futur vu du passé : would est juste ici."}, {"before": "ce nom EST HONNI dans le pays → that name ___ across the country", "opts": ["was reviled", "is reviled", "would be reviled"], "a": 1, "after": "", "why": "Vrai aujourd'hui : présent."}, {"before": "un membre du Congrès A DIT n'ÊTRE « pas sûr… » → a member of Congress said ___ “not sure”", "opts": ["to be", "being", "he was"], "a": 2, "after": "", "why": "Un sujet et un verbe conjugué."}, {"before": "l'un des opioïdes qui A TUÉ près de 500 000 Américains en vingt ans → one of the opioids that ___ nearly 500,000 Americans in twenty years", "opts": ["have killed", "would kill", "were killing"], "a": 0, "after": "", "why": "Période qui va jusqu'à aujourd'hui : present perfect (killed reste acceptable)."}, {"before": "la façon dont cette dynastie AVAIT CHANGÉ le monde → how that dynasty ___ the world", "opts": ["had changed", "has changed", "would change"], "a": 0, "after": "", "why": "Plus-que-parfait conservé ; l'original de Keefe dit simplement changed."}, {"before": "une histoire qui PARLERAIT d'ambition → a story that ___ about ambition", "opts": ["was", "would be", "will be"], "a": 1, "after": "", "why": "Conditionnel : would est juste ici."}]}, {"id": "ex2", "title": "Exercise 2 – Words that trap you", "type": "gap", "wide": true, "consigne": "Translate the word in capitals.", "items": [{"before": "l'ÉRECTION d'un empire pharmaceutique → the", "after": "", "a": ["building", "rise", "construction"], "why": "Jamais erection !"}, {"before": "ce nom est HONNI → that name is", "after": "", "a": ["reviled", "despised", "hated", "loathed"], "why": ""}, {"before": "une famille plus INFÂME → a more", "after": "", "a": ["evil", "despicable", "vile", "wicked"], "why": "Infamous = tristement célèbre : faux sens."}, {"before": "un ouvrage MAGISTRAL → a", "after": "", "a": ["masterly", "masterful", "brilliant", "magnificent"], "why": "book"}, {"before": "extrêmement DOCUMENTÉ → meticulously", "after": "", "a": ["researched", "documented"], "why": "researched est la collocation naturelle."}, {"before": "CONFESSE l'auteur → the author", "after": "", "a": ["admits", "acknowledges", "concedes", "confides"], "why": "confesses = avouer une faute."}, {"before": "l'APPÂT DU GAIN →", "after": "", "a": ["greed", "the lure of profit", "the lure of money"], "why": ""}, {"before": "un nom SANS TACHE → an", "after": "", "a": ["unblemished", "untarnished", "spotless", "unsullied"], "why": "name"}, {"before": "les AUTORITÉS SANITAIRES → the", "after": "", "a": ["health authorities", "public health authorities"], "why": "sanitary = hygiénique."}, {"before": "une HISTOIRE d'un genre différent → a different kind of", "after": "", "a": ["story"], "why": "history = l'histoire (discipline, passé)."}, {"before": "UN PETIT SIÈCLE plus tard →", "after": "", "a": ["barely a century", "not quite a century", "less than a century", "just under a century"], "why": "later"}]}, {"id": "ex3", "title": "Exercise 3 – Rebuild these sentences", "type": "translate", "consigne": "Write a natural English sentence, with a subject and a verb. Then compare.", "items": [{"q": "Entre les deux, l'érection d'un empire pharmaceutique et les milliards apportés par l'OxyContin.", "m": "In between came the building of a pharmaceutical empire and the billions brought in by OxyContin.", "why": "une phrase sans verbe reçoit un verbe (came)."}, {"q": "C'est l'histoire de cette famille que nous raconte le journaliste américain Patrick Radden Keefe.", "m": "American journalist Patrick Radden Keefe tells this family's story. / It is this family's story that American journalist Patrick Radden Keefe tells.", "why": "sujet – verbe – complément."}, {"q": "Un membre du Congrès a dit n'être « pas sûr de connaître une famille en Amérique qui soit plus infâme ».", "m": "A member of Congress said he was “not sure” he knew of any family in America that was “more evil”.", "why": "said he was ; any après une idée négative ; infâme = evil."}, {"q": "On trouve beaucoup d'excellents ouvrages sur la crise des opioïdes.", "m": "There are many excellent books on the opioid crisis.", "why": "on trouve = there are ; ouvrage = book."}]}, {"id": "ex4", "title": "Exercise 4 – Translate the whole text", "type": "translate", "consigne": "Translate the text (section 1), reread it with the checklist below, then compare.", "items": [{"q": "The Sackler family – the whole text.", "m": "They were an immigrant family like thousands of others. In the early twentieth century, Sophie Greenberg came from Poland to New York in search of the American Dream. There she met Isaac Sackler, who had come from Galicia. The couple would have three children: Arthur, Mortimer and Raymond. And despite a few reversals of fortune, they would have one source of pride: passing on an unblemished name to their sons. Barely a century and three generations later, that name is reviled across the country, and a member of Congress said he was “not sure” he knew of any family in America “more evil”… In between came the building of a pharmaceutical empire and the billions brought in by OxyContin, one of the opioids that, according to the health authorities, have killed nearly 500,000 Americans in twenty years.<br><br>It is this family's story that American journalist Patrick Radden Keefe tells in a masterly, meticulously researched book. “There are many excellent books on the opioid crisis,” the author admits. “But I wanted to write a different kind of story, a saga depicting three generations of a family dynasty and how that dynasty had changed the world, a story that would be about ambition, philanthropy, crime and impunity, the corruption of institutions, power and greed.”", "why": "would pour auront/aura/parlerait ; who had come ; phrase sans verbe → In between came ; 500,000 ; pas d'article devant les noms abstraits. Then open section 5 to compare with the English originals."}]}];
+/* ---------- Outils ---------- */
+const store = {
+  get(k) { try { return JSON.parse(localStorage.getItem('sackler-' + k)); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem('sackler-' + k, JSON.stringify(v)); } catch (e) {} },
+  clear() { try { Object.keys(localStorage).filter(k => k.startsWith('sackler-')).forEach(k => localStorage.removeItem(k)); } catch (e) {} },
+};
+function norm(s) {
+  return (s || '').toLowerCase()
+    .replace(/[‘’ʼ`´]/g, "'").replace(/[“”]/g, '"')
+    .replace(/\bcan't\b/g, 'cannot').replace(/\bcan not\b/g, 'cannot')
+    .replace(/\bdon't\b/g, 'do not').replace(/\bdoesn't\b/g, 'does not').replace(/\bdidn't\b/g, 'did not')
+    .replace(/\bisn't\b/g, 'is not').replace(/\baren't\b/g, 'are not').replace(/\bwon't\b/g, 'will not')
+    .replace(/\bit's\b/g, 'it is').replace(/\bshouldn't\b/g, 'should not').replace(/\bcouldn't\b/g, 'could not')
+    .replace(/[.,;:!?"()]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const scores = {};
+
+/* ---------- Rendu ---------- */
+function render(ex) {
+  const box = document.getElementById(ex.id);
+  const saved = store.get(ex.id) || {};
+  let h = `<h3>${ex.title}</h3><p class="consigne">${ex.consigne}</p><ol class="items">`;
+  ex.items.forEach((it, i) => {
+    const v = saved[i];
+    if (ex.type === 'rewrite') {
+      const val = v != null ? v : (ex.prefill ? it.start : '');
+      h += `<li data-i="${i}"><span class="prompt">${esc(it.q)}</span>
+        <input type="text" autocomplete="off" spellcheck="false" value="${esc(val)}"><div class="fb"></div></li>`;
+    } else if (ex.type === 'choice') {
+      h += `<li data-i="${i}">${esc(it.before)}<span class="choices">` +
+        it.opts.map((o, j) => `<label><input type="radio" name="${ex.id}-${i}" value="${j}" ${v == j ? 'checked' : ''}><span>${esc(o)}</span></label>`).join('') +
+        `</span>${esc(it.after)}<div class="fb"></div></li>`;
+    } else if (ex.type === 'gap') {
+      h += `<li data-i="${i}">${esc(it.before)} ${it.hint ? `<em>${esc(it.hint)}</em>` : ''}
+        <input type="text" class="gap" ${ex.wide ? 'style="width:12rem"' : ''} autocomplete="off" spellcheck="false" value="${esc(v || '')}"> ${esc(it.after)}<div class="fb"></div></li>`;
+    } else if (ex.type === 'article') {
+      let s = '';
+      it.parts.forEach((p, k) => {
+        s += esc(p);
+        if (k < it.parts.length - 1) {
+          const cur = v ? v[k] : '';
+          const cap = k === 0 && p === '';
+          s += `<select data-k="${k}"><option value="">…</option><option value="Ø" ${cur === 'Ø' ? 'selected' : ''}>Ø</option><option value="the" ${cur === 'the' ? 'selected' : ''}>${cap ? 'The' : 'the'}</option></select>`;
+        }
+      });
+      h += `<li data-i="${i}">${s}<div class="fb"></div></li>`;
+    } else if (ex.type === 'translate') {
+      h += `<li data-i="${i}"><span class="prompt">${esc(it.q)}</span>
+        <textarea spellcheck="false">${esc(v || '')}</textarea>
+        <div class="model"><div>${it.m}</div><div class="why">Points to check: ${it.why}</div></div></li>`;
+    }
+  });
+  h += '</ol><div class="bar">';
+  if (ex.type === 'translate') {
+    h += `<button data-act="show">Show a suggested translation</button><button class="ghost" data-act="reset">Clear</button>`;
+  } else {
+    h += `<button data-act="check">Check</button><button class="ghost" data-act="solution">Show answers</button><button class="ghost" data-act="reset">Clear</button><span class="score"></span>`;
+  }
+  h += '</div>';
+  box.innerHTML = h;
+
+  box.addEventListener('input', () => save(ex));
+  box.addEventListener('change', () => save(ex));
+  box.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); check(ex); } });
+  box.querySelector('.bar').addEventListener('click', e => {
+    const act = e.target.dataset.act; if (!act) return;
+    if (act === 'check') check(ex);
+    if (act === 'solution') check(ex, true);
+    if (act === 'show') box.querySelectorAll('.model').forEach(m => m.classList.toggle('show'));
+    if (act === 'reset') { store.set(ex.id, {}); delete scores[ex.id]; render(ex); updateTotal(); }
+  });
+}
+
+function read(ex, li) {
+  if (ex.type === 'rewrite' || ex.type === 'gap') return li.querySelector('input').value;
+  if (ex.type === 'translate') return li.querySelector('textarea').value;
+  if (ex.type === 'choice') { const r = li.querySelector('input:checked'); return r ? +r.value : null; }
+  if (ex.type === 'article') return [...li.querySelectorAll('select')].map(s => s.value);
+}
+function save(ex) {
+  const box = document.getElementById(ex.id), data = {};
+  box.querySelectorAll('li[data-i]').forEach(li => data[li.dataset.i] = read(ex, li));
+  store.set(ex.id, data);
+}
+
+function check(ex, reveal = false) {
+  const box = document.getElementById(ex.id);
+  let ok = 0;
+  box.querySelectorAll('li[data-i]').forEach(li => {
+    const it = ex.items[li.dataset.i], v = read(ex, li), fb = li.querySelector('.fb');
+    let good = false, expected = '', hint = '';
+    if (ex.type === 'rewrite') {
+      good = it.a.some(a => norm(a) === norm(v));
+      expected = it.a[0];
+      if (ex.noQuestionMark && /\?\s*$/.test(v)) { good = false; hint = 'Pas de point d’interrogation : ce n’est pas une question.'; }
+      if (ex.needQuestionMark && good && !/\?\s*$/.test(v)) hint = 'N’oublie pas le point d’interrogation.';
+    } else if (ex.type === 'gap') {
+      good = it.a.some(a => norm(a) === norm(v)); expected = it.a.join(' / ');
+    } else if (ex.type === 'choice') {
+      good = v === it.a; expected = it.opts[it.a];
+    } else if (ex.type === 'article') {
+      good = it.a.every((a, k) => v[k] === a); expected = it.a.join(' … ');
+    }
+    if (good) ok++;
+    li.classList.toggle('ok', good); li.classList.toggle('ko', !good);
+    const empty = v == null || (typeof v === 'string' && !v.trim()) || (Array.isArray(v) && v.some(x => !x));
+    if (good) fb.innerHTML = `<span class="good">✓ Correct</span>` + (it.why ? ` – ${it.why}` : '') + (hint ? `<span class="hint">${hint}</span>` : '');
+    else if (reveal || !empty) fb.innerHTML = `<span class="bad">✗</span> ${reveal || !empty ? 'Expected answer: <b>' + esc(expected) + '</b>' : ''}` + (it.why ? ` – ${it.why}` : '') + (hint ? `<span class="hint">${hint}</span>` : '');
+    else fb.innerHTML = `<span class="bad">Not answered</span>`;
+  });
+  scores[ex.id] = [ok, ex.items.length];
+  box.querySelector('.score').textContent = `${ok} / ${ex.items.length}`;
+  updateTotal();
+}
+function updateTotal() {
+  const v = Object.values(scores);
+  if (!v.length) { document.getElementById('total').textContent = 'Total score: –'; return; }
+  const ok = v.reduce((a, b) => a + b[0], 0), n = v.reduce((a, b) => a + b[1], 0);
+  document.getElementById('total').textContent = `Total score (checked exercises): ${ok} / ${n}`;
+}
+
+/* Listes de méthode */
+document.querySelectorAll('.checklist').forEach(ul => {
+  const k = ul.dataset.key, saved = store.get(k) || [];
+  const boxes = ul.querySelectorAll('input');
+  boxes.forEach((b, i) => { b.checked = !!saved[i]; b.addEventListener('change', () => store.set(k, [...boxes].map(x => x.checked))); });
+});
+
+EX.forEach(render);
+document.getElementById('resetAll').addEventListener('click', () => {
+  if (!confirmReset()) return;
+  store.clear(); for (const k in scores) delete scores[k];
+  EX.forEach(render); document.querySelectorAll('.checklist input').forEach(b => b.checked = false); updateTotal();
+});
+function confirmReset() {
+  const b = document.getElementById('resetAll');
+  if (b.dataset.armed) { delete b.dataset.armed; b.textContent = 'Clear all'; return true; }
+  b.dataset.armed = '1'; b.textContent = 'Click again to confirm';
+  setTimeout(() => { delete b.dataset.armed; b.textContent = 'Clear all'; }, 3000);
+  return false;
+}
+</script>
+</body>
+</html>
